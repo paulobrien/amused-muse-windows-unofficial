@@ -211,7 +211,7 @@ Use the explicit flag you need. **Running the script without a flag also builds 
 
 ### Run the checks
 
-**Offline checks.** Run these after building the release. This is the same subset that runs on GitHub. It checks permissions, navigation, recovery, file handling, preferences, update rules, notification actions and repair of a damaged test copy of the WebView2 loader.
+**Offline checks.** For a one-command build and test in PowerShell 7, run `./tools/verify_release.ps1` from the repository root. This is the same script used on GitHub. To run the tests separately after building the release, use the commands below. It checks permissions, navigation, recovery, file handling, preferences, update rules, notification actions and repair of a damaged test copy of the WebView2 loader.
 
 ```powershell
 python -B tools/build_preview.py --shell-test
@@ -308,10 +308,10 @@ For changes, keep the connected and offline hosts separate. Include tests for ch
 
 ### Preparing a release
 
-1. Update version metadata in [Release.cs](host/Release.cs) and this guide together.
+1. Update version metadata in [Release.cs](host/Release.cs) and this guide together. Add release notes in `docs/releases/vX.Y.Z.md` matching the tag, following [the v0.4.0 example](docs/releases/v0.4.0.md).
 2. Build from a clean checkout and run the checks above. Verify that **About Amused** and the executable's file properties match the release tag.
 3. Inspect the staged file list and diff. Exclude disk images, extracted resources, profiles, private test captures, local credentials and generated build folders. The README images use simulated data. Regenerate them with `.\build\ShellCheck.exe --screenshots` after building the tests, review the files in `build\ShellCheck` and copy only the four intended PNGs into `docs/images`. The main image uses [this offline page](tools/sample-chat.html).
-4. Review the [Windows beta workflow](.github/workflows/release.yml). Pull requests and pushes to `main` build and check the project. A **pushed version tag** matching the compiled version (for example `v0.4.0`) also publishes an unsigned GitHub prerelease with `Amused.exe` and `Amused.exe.sha256`. Push a tag only after completing the manual checks. The workflow needs permission to create releases.
+4. Review the [Windows beta workflow](.github/workflows/release.yml). Pull requests and pushes to `main` build and check the project. A **pushed version tag** matching the compiled version (for example `v0.4.0`) rebuilds the app, checks it and publishes an unsigned GitHub prerelease directly with `Amused.exe` and `Amused.exe.sha256`. Push a tag only after completing the manual checks. The workflow needs permission to create releases.
 5. When maintaining a fork, change the repository in [Settings.cs](host/Settings.cs) and the download link above before distribution. The default update source is `paulobrien/amused-muse-windows-unofficial`.
 
 ## Licence and attribution
