@@ -1,0 +1,2691 @@
+Suggested area,Swift name,Kind,Field or case count
+Account and service,AbraTokenExchanger,enum,0
+Account and service,AbraTokenExchanger.ExchangeError,enum,7
+Account and service,AbraTokenExchanger.LoginCredentials,struct,7
+Account and service,AbraTokenExchanger.Response,struct,4
+Account and service,ActivationCheckoutCoordinator,class,4
+Account and service,ActivationCheckoutSheet,struct,3
+Account and service,ActivationCheckoutWebView,struct,3
+Account and service,ActivationInlineWebPage,struct,6
+Account and service,ActivationPageProbe,class,3
+Account and service,ActivationWebPage,struct,4
+Account and service,ActivationWebSheet,struct,5
+Account and service,ActivationWebSheetCoordinator,class,6
+Account and service,ActivationWebView,struct,7
+Account and service,AmbientDeactivationAction,enum,4
+Account and service,AuthBrowserCoverTiming,struct,1
+Account and service,AuthBrowserCoverTiming.Phase,enum,2
+Account and service,AuthBrowserCoverTiming.Window,struct,3
+Account and service,AuthBrowserDelivery,struct,1
+Account and service,AuthBrowserEffect,enum,3
+Account and service,AuthBrowserEvent,enum,11
+Account and service,AuthBrowserNavigation,struct,5
+Account and service,AuthBrowserObservation,struct,3
+Account and service,AuthBrowserPreloadPromotion,struct,1
+Account and service,AuthBrowserPreparation,class,2
+Account and service,AuthBrowserPreparation.Key,struct,2
+Account and service,AuthBrowserPresentation,enum,3
+Account and service,AuthBrowserPurpose,enum,3
+Account and service,AuthBrowserState,struct,4
+Account and service,AuthCheckoutPopup,class,14
+Account and service,AuthCredentialAccess,struct,4
+Account and service,AuthCredentialRecordStore,struct,1
+Account and service,AuthCredentialRecordStore.Backend,struct,5
+Account and service,AuthCredentialRecordStore.CookieRecord,struct,4
+Account and service,AuthCredentialRecordStore.CookieRecord.CodingKeys,enum,4
+Account and service,AuthCredentialRecordStore.NativeRecord,struct,2
+Account and service,AuthCredentialRecordStore.NativeRecord.CodingKeys,enum,2
+Account and service,AuthCredentialRecordStore.StorageError,enum,4
+Account and service,AuthCredentialRefreshRejection,enum,4
+Account and service,AuthCredentialState,enum,5
+Account and service,AuthCredentialTransport,class,1
+Account and service,AuthCredentials,struct,2
+Account and service,AuthDialog,enum,0
+Account and service,AuthDialog.Dialog,struct,6
+Account and service,AuthDialog.Watch,struct,6
+Account and service,AuthDialog.Watch.Sighting,struct,4
+Account and service,AuthDialog.Watch.Step,enum,3
+Account and service,AuthDialog.Window,struct,3
+Account and service,AuthError,enum,9
+Account and service,AuthHostedLoginEffect,enum,5
+Account and service,AuthKeychainTransaction,enum,0
+Account and service,AuthKeychainTransaction.Lock,class,3
+Account and service,AuthKeychainTransaction.LockError,enum,3
+Account and service,AuthKeychainTransaction.RemovalError,enum,2
+Account and service,AuthLegacyCookieSession,struct,2
+Account and service,AuthLegacyCredentialSnapshot,struct,6
+Account and service,AuthLegacyLogout,struct,4
+Account and service,AuthLegacyLogoutRecovery,struct,2
+Account and service,AuthLegacyStorageInspection,struct,4
+Account and service,AuthLoginPhase,enum,10
+Account and service,AuthLogoutResult,struct,2
+Account and service,AuthLogoutRevocation,enum,3
+Account and service,AuthManager,class,89
+Account and service,AuthManager.ActivationPreflight,struct,4
+Account and service,AuthManager.NativeActivationLoad,enum,4
+Account and service,AuthManager.NativeLoginAcceptance,struct,4
+Account and service,AuthManager.NativeLoginCommitFailure,enum,1
+Account and service,AuthManager.NativeLoginCompletion,class,1
+Account and service,AuthNativeCredentialSnapshot,struct,10
+Account and service,AuthNativeCredentialSnapshot.CodingKeys,enum,10
+Account and service,AuthNativeCredentialSnapshot.Key,enum,6
+Account and service,AuthNativeLogout,struct,3
+Account and service,AuthNativeLogout.Progress,enum,3
+Account and service,AuthNativeSessionRestorer,enum,0
+Account and service,AuthNativeSessionRestorer.Credential,struct,4
+Account and service,AuthNativeSessionRestorer.Failure,enum,3
+Account and service,AuthNativeSessionRestorer.Operations,struct,7
+Account and service,AuthOperationStamp,struct,4
+Account and service,AuthRememberedLoginForget.StorageError,enum,1
+Account and service,AuthRememberedLoginPreparation,class,1
+Account and service,AuthRenewedCookieReceipt,struct,2
+Account and service,AuthRenewedCookieReceipt.CodingKeys,enum,2
+Account and service,AuthRequestContext,struct,5
+Account and service,AuthRolloutPolicy,enum,0
+Account and service,AuthRolloutPolicy.Gate,struct,4
+Account and service,AuthRolloutPolicy.Gate.CodingKeys,enum,4
+Account and service,AuthRolloutPolicy.Subject,enum,2
+Account and service,AuthRolloutPolicy.Subject.CodingKeys,enum,2
+Account and service,AuthRolloutPolicy.Subject.DeviceCodingKeys,enum,1
+Account and service,AuthRolloutPolicy.Subject.UserCodingKeys,enum,1
+Account and service,AuthRolloutStorageObservation,enum,2
+Account and service,AuthSessionCredentials,enum,2
+Account and service,AuthSessionID,struct,2
+Account and service,AuthSessionRefresh,class,1
+Account and service,AuthSessionRefresh.Result,struct,2
+Account and service,AuthSessionRefresh.TokenError,enum,2
+Account and service,AuthSessionTokens.LoginCredentials,enum,2
+Account and service,AuthState,struct,19
+Account and service,AuthWebPresentation,enum,2
+Account and service,AuthWebViewPopupCoordinator,class,2
+Account and service,BackgroundComputerTargetSnapshot.Identity,struct,7
+Account and service,BrowserApplicationRegistry.ApplicationIdentity,struct,3
+Account and service,BrowserNodeAuthority,class,9
+Account and service,BrowserNodePolicyOnlyAuthority,class,0
+Account and service,BrowserRuntimeRelease,struct,7
+Account and service,CardPanelView,struct,3
+Account and service,CardVaultAddCardFlow,class,8
+Account and service,CardVaultAddCardFlow.KeySyncDecision,enum,3
+Account and service,CardVaultAddCardFlow.KeySyncEntry,enum,5
+Account and service,CardVaultAddCardSaveHandler,class,5
+Account and service,CardVaultAddCardStart,enum,2
+Account and service,CardVaultApprovalBoundFillKeyVerifier,struct,3
+Account and service,CardVaultCallIDs,struct,2
+Account and service,CardVaultCantOpenHere,struct,2
+Account and service,CardVaultCantOpenHere.Reason,enum,2
+Account and service,CardVaultCheckoutCard,enum,0
+Account and service,CardVaultCheckoutCard.ApprovedCheckout,struct,2
+Account and service,CardVaultCheckoutCard.FillRequestRead,enum,3
+Account and service,CardVaultCheckoutCard.PageApproval,struct,4
+Account and service,CardVaultCheckoutCard.Result,enum,5
+Account and service,CardVaultCheckoutCard.VMApprovalRead,enum,2
+Account and service,CardVaultCheckoutDecisionScreen,struct,3
+Account and service,CardVaultCheckoutDecisionScreen.Outcome,enum,5
+Account and service,CardVaultCloseWaiters,struct,2
+Account and service,CardVaultEditCardWindow,class,3
+Account and service,CardVaultFillRequestConsistencyCheck,struct,4
+Account and service,CardVaultKeyCheck,struct,4
+Account and service,CardVaultKeySyncCheckIn,class,10
+Account and service,CardVaultKeySyncDevices,class,3
+Account and service,CardVaultKeySyncDevices.Cache,struct,3
+Account and service,CardVaultKeySyncMac,enum,0
+Account and service,CardVaultKeySyncMac.Backend,enum,2
+Account and service,CardVaultKeySyncStartOver,class,7
+Account and service,CardVaultKeySyncStartOver.Check,enum,3
+Account and service,CardVaultKeySyncStartOver.Outcome,enum,3
+Account and service,CardVaultKeyVerdict,struct,5
+Account and service,CardVaultLastSavedCard,struct,2
+Account and service,CardVaultM3Backend,enum,3
+Account and service,CardVaultM3DeviceSync,class,11
+Account and service,CardVaultM3DeviceSync.Result,enum,5
+Account and service,CardVaultM3DeviceSync.Trigger,enum,3
+Account and service,CardVaultM3Production,class,15
+Account and service,CardVaultM3Production.SheetWindows,struct,1
+Account and service,CardVaultNewDeviceReset,enum,0
+Account and service,CardVaultNewDeviceReset.FirstAnswer,class,1
+Account and service,CardVaultNewDeviceReset.FirstAnswer.State,enum,2
+Account and service,CardVaultNewDeviceReset.Found,enum,2
+Account and service,CardVaultNewDeviceReset.KeyState,struct,2
+Account and service,CardVaultOutcome,struct,15
+Account and service,CardVaultOutcome.Detail,struct,2
+Account and service,CardVaultOutcome.Kind,enum,6
+Account and service,CardVaultPasskey.Failure,enum,9
+Account and service,CardVaultPasskeyHarborSteps,struct,4
+Account and service,CardVaultSanctionsAttestation,struct,3
+Account and service,CardVaultSanctionsScreen,struct,5
+Account and service,CardVaultSanctionsScreen.Answer,enum,2
+Account and service,CardVaultSanctionsScreen.Outcome,enum,6
+Account and service,CardVaultSanctionsScreen.Screening,struct,2
+Account and service,CardVaultSanctionsScreeningTransport,class,10
+Account and service,CardVaultSanctionsScreeningTransport.Downloads,enum,2
+Account and service,CardVaultSanctionsScreeningTransport.Screened,enum,3
+Account and service,CardVaultSanctionsStops,class,4
+Account and service,CardVaultSavedCard,struct,3
+Account and service,CardVaultSavedHereCards,struct,3
+Account and service,CardVaultSavedHereTracker,struct,9
+Account and service,CardVaultSavedHereTrackingSource,struct,2
+Account and service,CardVaultSaver,class,15
+Account and service,CardVaultSaver.ListedAfterNoAnswer,enum,2
+Account and service,CardVaultSignOuts,class,1
+Account and service,CardVaultWalletAddCardCommandHandler,struct,1
+Account and service,ChromeVaultCandidate,struct,6
+Account and service,ChromeVaultRecord,struct,2
+Account and service,ChromeVaultRecord.CodingKeys,enum,2
+Account and service,ComputerActionEvidenceStore.Token,struct,2
+Account and service,ComputerControlExecution.Authorization,struct,6
+Account and service,ComputerControlObservationIdentity,struct,4
+Account and service,ComputerControlProcessIdentity,struct,3
+Account and service,ComputerControlProcessLease,class,3
+Account and service,ComputerControlProcessLease.Holder,struct,5
+Account and service,ComputerControlWindowIdentity,enum,0
+Account and service,ComputerControlWindowIdentity.FrameMatch,enum,3
+Account and service,ComputerControlWindowIdentity.FrameRow,struct,4
+Account and service,ComputerUseAuthorization,struct,8
+Account and service,ComputerUseAuthorization.LastReady,class,1
+Account and service,ComputerUseAuthorization.LiveReadings,struct,3
+Account and service,ComputerUseAuthorization.ProbeMemo,class,3
+Account and service,ComputerUseAuthorization.RedactionVerdict,class,2
+Account and service,ComputerUseAuthorization.ScreenRecordingReadings,struct,2
+Account and service,ComputerUseAuthorization.ScreenRecordingRestartHistory,struct,3
+Account and service,ComputerUseAuthorization.Status,struct,2
+Account and service,ConnectorOAuthLaunch,enum,0
+Account and service,ConnectorOAuthLaunch.Callback,struct,5
+Account and service,ConnectorOAuthLaunch.DirectCallback,struct,6
+Account and service,CvmSwitchCoverView,struct,1
+Account and service,DebugLoggingAuthTransport,class,1
+Account and service,DescriptorBoundFile.Identity,struct,2
+Account and service,DiagnosticJournalKeychain,struct,0
+Account and service,DictationReleasedHold,struct,3
+Account and service,DoubleOptionTapSessionLease,class,1
+Account and service,EndoActivationCredentials,class,1
+Account and service,EndoAudioCaptureLease,struct,5
+Account and service,EndoAuthDurableDeviceID.Failure,enum,1
+Account and service,EndoAuthEventSink,struct,0
+Account and service,EndoAuthRolloutConfigClient,class,47
+Account and service,EndoAuthRolloutConfigClient.DeviceDecision,struct,20
+Account and service,EndoAuthRolloutConfigClient.DeviceDecision.CodingKeys,enum,20
+Account and service,EndoAuthRolloutConfigClient.DeviceFetchFailure,enum,4
+Account and service,EndoAuthRolloutConfigClient.DeviceFetchReport,struct,13
+Account and service,EndoAuthRolloutConfigClient.DeviceSnapshot,struct,4
+Account and service,EndoAuthRolloutConfigClient.DeviceSnapshot.CodingKeys,enum,4
+Account and service,EndoAuthRolloutConfigClient.DeviceStatus,enum,4
+Account and service,EndoAuthRolloutConfigClient.Flight,class,7
+Account and service,EndoAuthRolloutConfigClient.NativeTransportSettings,struct,5
+Account and service,EndoAuthRolloutConfigClient.NativeTransportSettings.CodingKeys,enum,5
+Account and service,EndoAuthRolloutConfigClient.RefreshTrigger,enum,2
+Account and service,EndoAuthRolloutConfigClient.RuntimeSpec,enum,2
+Account and service,EndoAuthRolloutConfigClient.SessionOwner,struct,2
+Account and service,EndoAuthRolloutConfigClient.SessionSnapshot,struct,3
+Account and service,EndoAuthRolloutConfigClient.StoredNativeAuthUser,struct,5
+Account and service,EndoAuthRolloutConfigClient.StoredNativeAuthUser.CodingKeys,enum,5
+Account and service,EndoAuthRolloutConfigClient.ValueSource,enum,4
+Account and service,EndoAuthRolloutTransport,class,1
+Account and service,EndoCvmEligibility,class,4
+Account and service,EndoCvmEligibilityStore,class,2
+Account and service,EndoDictationCaptureLease,struct,4
+Account and service,EndoDictationSessionController,class,9
+Account and service,EndoDictationSessionController.ComposerOwner,struct,2
+Account and service,EndoDictationSessionController.ComposerOwner.Kind,enum,5
+Account and service,EndoDictationSessionController.SessionOwner,enum,2
+Account and service,EndoDictationSessionController.WeakSession,struct,1
+Account and service,EndoGatewayTransportListener,class,2
+Account and service,EndoNodeGatewayTransportAdapter,class,4
+Account and service,EndoNodeIdentityAdapter,struct,2
+Account and service,EndoNoiseConnectionDemandAdapter,class,0
+Account and service,EndoNoiseConnectionDemandBroker,class,8
+Account and service,EndoPasskeyEnrollmentClient,class,9
+Account and service,EndoPasskeyEnrollmentClient.CompleteRequest,struct,2
+Account and service,EndoPasskeyEnrollmentClient.CompleteRequest.CodingKeys,enum,2
+Account and service,EndoPasskeyEnrollmentClient.CreationResult,enum,4
+Account and service,EndoPasskeyEnrollmentClient.EnrollmentError,enum,2
+Account and service,EndoPasskeyEnrollmentClient.FRLCredentials,struct,4
+Account and service,EndoPasskeyEnrollmentClient.PendingOffer,struct,5
+Account and service,EndoPasskeyEnrollmentClient.StartRequest,struct,1
+Account and service,EndoPasskeyEnrollmentClient.StartRequest.CodingKeys,enum,1
+Account and service,EndoPasskeyEnrollmentOptions,struct,9
+Account and service,EndoPasskeyEnrollmentOptions.CodingKeys,enum,9
+Account and service,EndoPasskeyEnrollmentOptions.ExcludedCredential,struct,3
+Account and service,EndoPasskeyEnrollmentOptions.ExcludedCredential.CodingKeys,enum,3
+Account and service,EndoPasskeyRegistrationProof,struct,3
+Account and service,EndoPasskeyUpsellKind,enum,4
+Account and service,FirstRunAppsCard,struct,7
+Account and service,FirstRunDictationShortcutCard,struct,6
+Account and service,FocusGuardForegroundLeasePhase,enum,16
+Account and service,FocusGuardForegroundLeaseState,struct,8
+Account and service,FocusGuardForegroundLeaseToken,struct,10
+Account and service,FocusGuardSelfActivationEntry,struct,5
+Account and service,ForeignActivation,class,10
+Account and service,ForeignActivation.Activation,struct,5
+Account and service,ForeignActivation.App,struct,2
+Account and service,HatchAccountBrowser,class,23
+Account and service,HatchAccountBrowserCover,class,2
+Account and service,HatchAccountBrowserHost,class,3
+Account and service,HatchAccountDestination,enum,6
+Account and service,HatchAccountNavigationDelegate,class,49
+Account and service,HatchAccountRequestError,enum,6
+Account and service,HatchAccountsCenterClient,class,1
+Account and service,HatchAccountsCenterClient.RequestError,enum,3
+Account and service,HatchAppVMAttribution,struct,3
+Account and service,HatchAuth,class,24
+Account and service,HatchAuth.LeaseResponse,struct,2
+Account and service,HatchAuth.WakeResult,struct,2
+Account and service,HatchAuth.WakeSource,enum,3
+Account and service,HatchAuthError,enum,11
+Account and service,HatchBugReportSession,class,2
+Account and service,HatchClient.GatewayStreamStats,struct,5
+Account and service,HatchClient.SessionRefreshBudget,struct,3
+Account and service,HatchClientCvmOutcome,enum,3
+Account and service,HatchConfidentialSecretStore.StoreError,enum,2
+Account and service,HatchConnectionHealthProbe,class,4
+Account and service,HatchConnectionHealthSample,struct,5
+Account and service,HatchConnectionHealthSample.CodingKeys,enum,5
+Account and service,HatchConnectionRecoveryAction,enum,4
+Account and service,HatchConnectionRecoveryGate,class,2
+Account and service,HatchConnectionState,class,6
+Account and service,HatchConnectionStatus,enum,4
+Account and service,HatchConnectorOAuthSession,class,10
+Account and service,HatchConnectorOAuthSession.OAuthSessionError,enum,6
+Account and service,HatchCvmActivationLogOutButton,struct,0
+Account and service,HatchCvmActivationMessageProxy,class,1
+Account and service,HatchCvmActivationPinStep,struct,1
+Account and service,HatchCvmActivationRequestStore,class,3
+Account and service,HatchCvmActivationRequestStore.Entry,enum,2
+Account and service,HatchCvmActivationRequestStore.State,enum,3
+Account and service,HatchCvmActivationSetup,class,4
+Account and service,HatchCvmActivationSetup.Phase,enum,6
+Account and service,HatchCvmActivationSetupView,struct,3
+Account and service,HatchCvmActivationWebContainer,struct,1
+Account and service,HatchCvmActivationWebView,class,13
+Account and service,HatchCvmActivationWebView.Event,enum,4
+Account and service,HatchCvmCheckpointStore,struct,3
+Account and service,HatchCvmChipAllowlist,struct,2
+Account and service,HatchCvmChipAllowlistError,enum,11
+Account and service,HatchCvmChipClaim,struct,10
+Account and service,HatchCvmChipClaim.CodingKeys,enum,10
+Account and service,HatchCvmChipClaim.LegacyCodingKeys,enum,1
+Account and service,HatchCvmChipClaimDisposition,enum,4
+Account and service,HatchCvmChipClaimStore,class,3
+Account and service,HatchCvmChipClaimStore.Lookup,enum,3
+Account and service,HatchCvmChipSelectionBudget,class,7
+Account and service,HatchCvmChipSelectionBudget.Purpose,enum,2
+Account and service,HatchCvmChipSelectionBudget.Selection,struct,6
+Account and service,HatchCvmChipSelectionBudget.Spend,struct,2
+Account and service,HatchCvmChipSelectionBudget.Spend.CodingKeys,enum,2
+Account and service,HatchCvmClaimRejection,enum,5
+Account and service,HatchCvmColdLeaseError,enum,4
+Account and service,HatchCvmColdLeaseError.Rejection,enum,9
+Account and service,HatchCvmColdLeaseProvisioningError,enum,7
+Account and service,HatchCvmColdLeaseStore,class,2
+Account and service,HatchCvmColdLeaseStore.FirstUnlockBid,struct,2
+Account and service,HatchCvmColdLeaseStore.FirstUnlockBid.CodingKeys,enum,2
+Account and service,HatchCvmColdLeaseStore.Record,struct,5
+Account and service,HatchCvmColdLeaseStore.Record.CodingKeys,enum,5
+Account and service,HatchCvmDowngradeCheckpoint,struct,7
+Account and service,HatchCvmDowngradeCheckpoint.CodingKeys,enum,7
+Account and service,HatchCvmDowngradeCheckpoint.Phase,enum,2
+Account and service,HatchCvmDowngradeOperation,class,2
+Account and service,HatchCvmDowngradeOperation.Dependencies,struct,13
+Account and service,HatchCvmEscrowCeremony,struct,2
+Account and service,HatchCvmEscrowCeremony.Binding,struct,5
+Account and service,HatchCvmExportEnableResult,enum,3
+Account and service,HatchCvmImportEnableResult,enum,5
+Account and service,HatchCvmIsolatedSurface,enum,2
+Account and service,HatchCvmKey,class,1
+Account and service,HatchCvmKeyDisclosureRead,struct,4
+Account and service,HatchCvmLoadingClip,struct,7
+Account and service,HatchCvmLoopingVideo,struct,3
+Account and service,HatchCvmLoopingVideoView,class,7
+Account and service,HatchCvmMigration,enum,0
+Account and service,HatchCvmMigration.Failure,enum,11
+Account and service,HatchCvmMigration.Preparation,struct,2
+Account and service,HatchCvmMigration.Status,struct,11
+Account and service,HatchCvmMigration.Status.FerryPhase,enum,15
+Account and service,HatchCvmMigration.Status.Stage,enum,8
+Account and service,HatchCvmMigrationAssociation,struct,4
+Account and service,HatchCvmMigrationAssociation.State,enum,3
+Account and service,HatchCvmMigrationCheckpoint,struct,11
+Account and service,HatchCvmMigrationCheckpoint.CodingKeys,enum,11
+Account and service,HatchCvmMigrationCheckpoint.Completion,struct,2
+Account and service,HatchCvmMigrationCheckpoint.Completion.CodingKeys,enum,2
+Account and service,HatchCvmMigrationCheckpoint.Phase,enum,4
+Account and service,HatchCvmMigrationEmbedState,struct,5
+Account and service,HatchCvmMigrationEmbedState.Destination,enum,2
+Account and service,HatchCvmMigrationFailurePlan,struct,2
+Account and service,HatchCvmMigrationFailurePlan.CheckpointAction,enum,3
+Account and service,HatchCvmMigrationOperation,class,2
+Account and service,HatchCvmMigrationOperation.Dependencies,struct,17
+Account and service,HatchCvmMigrationOperation.Failure,enum,15
+Account and service,HatchCvmMigrationOperation.HeldStartResend,struct,3
+Account and service,HatchCvmMigrationOperation.Outcome,enum,2
+Account and service,HatchCvmMigrationRunner,class,13
+Account and service,HatchCvmMigrationVM,struct,8
+Account and service,HatchCvmPinChangePresenter,class,2
+Account and service,HatchCvmPinChangePresenter.Session,struct,3
+Account and service,HatchCvmPinChangeResult,enum,3
+Account and service,HatchCvmPinChangeSheet,struct,1
+Account and service,HatchCvmPinVerifierHandoff,struct,8
+Account and service,HatchCvmPinVerifierHandoff.CodingKeys,enum,8
+Account and service,HatchCvmPinVerifierHandoffStore,class,3
+Account and service,HatchCvmPinVerifierHandoffStore.Lookup,enum,3
+Account and service,HatchCvmProvisioningPin,struct,5
+Account and service,HatchCvmProvisioningPin.CodingKeys,enum,5
+Account and service,HatchCvmProvisioningPin.Kind,enum,2
+Account and service,HatchCvmProvisioningPinRead,enum,3
+Account and service,HatchCvmProvisioningPinStore,class,3
+Account and service,HatchCvmProvisioningPinStore.Lookup,enum,4
+Account and service,HatchCvmReplaceStateRateLimit,struct,2
+Account and service,HatchCvmReplaceStateRead,enum,3
+Account and service,HatchCvmReplacementCoordinator,class,16
+Account and service,HatchCvmReplacementCoordinator.ChipBidEvent,enum,3
+Account and service,HatchCvmReplacementCoordinator.ChipBudgetReport,struct,10
+Account and service,HatchCvmReplacementCoordinator.ChipBudgetReport.Kind,enum,2
+Account and service,HatchCvmReplacementCoordinator.Dependencies,struct,22
+Account and service,HatchCvmReplacementCoordinator.OrphanedSecretCheck,enum,3
+Account and service,HatchCvmReplacementSnapshot,struct,7
+Account and service,HatchCvmReplacementSnapshot.SelectionStatus,enum,10
+Account and service,HatchCvmSecretStoreResult,enum,3
+Account and service,HatchCvmSecretVault,class,4
+Account and service,HatchCvmStandardLeaseHold,class,1
+Account and service,HatchCvmSwitchBackPolicy,enum,0
+Account and service,HatchCvmSwitchBackPolicy.InventoryVM,struct,2
+Account and service,HatchCvmSwitchCheckpoint,struct,16
+Account and service,HatchCvmSwitchCheckpoint.CodingKeys,enum,16
+Account and service,HatchCvmSwitchCheckpoint.Phase,enum,4
+Account and service,HatchCvmSwitchCheckpointStore,class,2
+Account and service,HatchCvmSwitchCheckpointStore.Read,enum,3
+Account and service,HatchCvmSwitchCoordinator,class,6
+Account and service,HatchCvmSwitchCoordinator.Session,struct,10
+Account and service,HatchCvmSwitchResume,enum,4
+Account and service,HatchCvmSystemKeychain,struct,0
+Account and service,HatchEmbedDeliveredCredential,struct,2
+Account and service,HatchEmbedNativeActivationButton,class,19
+Account and service,HatchEmbedNativeActivationControls,class,15
+Account and service,HatchEmbedNativeActivationControls.CSSViewportSize,struct,2
+Account and service,HatchEmbedNativeActivationControls.CircleStyle,struct,2
+Account and service,HatchEmbedNativeActivationControls.DisabledReason,enum,1
+Account and service,HatchEmbedNativeActivationControls.ReadyRevealAnimation,enum,0
+Account and service,HatchEmbedNativeActivationControls.ReadyRevealAnimation.Sample,struct,3
+Account and service,HatchEmbedNativeActivationControls.Report,struct,11
+Account and service,HatchEmbedNativeActivationGate,struct,4
+Account and service,HatchEmbedNativeActivationGate.Cover,enum,6
+Account and service,HatchEmbedNetworkProbe.URLSessionReading,struct,2
+Account and service,HatchEmbedStuckPolicy.URLSessionArm,enum,4
+Account and service,HatchEmbedStuckRecovery,class,4
+Account and service,HatchEmbedStuckRecovery.Episode,class,32
+Account and service,HatchEmbedSubscriptionScope,struct,5
+Account and service,HatchEmbedUserActivation,struct,5
+Account and service,HatchEmbedUserActivation.Decision,enum,3
+Account and service,HatchEmbedUserActivation.Event,struct,12
+Account and service,HatchEmbedUserActivation.Event.Kind,enum,3
+Account and service,HatchEmbedUserActivation.Input,enum,3
+Account and service,HatchEmbedUserActivation.NativePress,struct,3
+Account and service,HatchEmbedUserActivation.Start,enum,2
+Account and service,HatchEmbedVMRow,struct,6
+Account and service,HatchFunnelSession,class,6
+Account and service,HatchFunnelSession.Stage,struct,2
+Account and service,HatchFunnelSession.Stage.CodingKeys,enum,2
+Account and service,HatchFunnelSession.State,struct,11
+Account and service,HatchFunnelSession.State.CodingKeys,enum,11
+Account and service,HatchGlassBaseToken,enum,5
+Account and service,HatchIdentity,struct,7
+Account and service,HatchIdentity.CodingKeys,enum,7
+Account and service,HatchNativePrivateAuth,struct,2
+Account and service,HatchOAuthPopupInterceptor,class,4
+Account and service,HatchProvenStandardVMs,struct,1
+Account and service,HatchRefreshTokenRedemption,enum,0
+Account and service,HatchRefreshTokenRedemption.Outcome,enum,3
+Account and service,HatchReleaseNotesCandidate,struct,3
+Account and service,HatchReleaseNotesPresenter,class,3
+Account and service,HatchReleaseNotesView,struct,1
+Account and service,HatchReleaseNotesWebView,struct,2
+Account and service,HatchReleaseNotesWebView.Coordinator,class,3
+Account and service,HatchSessionRevocation,enum,0
+Account and service,HatchSessionRevocation.Reply,struct,1
+Account and service,HatchSessionRevocation.Reply.CodingKeys,enum,1
+Account and service,HatchSettings.AutomaticVMWake,enum,4
+Account and service,HatchSettings.VMFetchFailure,enum,2
+Account and service,HatchSettings.VMRefusal,struct,2
+Account and service,HatchSettings.VMTokenRefreshOutcome,enum,3
+Account and service,HatchSharedConnectionHealth,struct,3
+Account and service,HatchSharedConnectionHealth.CodingKeys,enum,3
+Account and service,HatchStorageRecoveryAlert,struct,2
+Account and service,HatchStorageRecoveryAlert.Kind,enum,4
+Account and service,HatchStorageRecoveryCapacity,struct,4
+Account and service,HatchStorageRecoveryClient,struct,2
+Account and service,HatchStorageRecoveryClient.FailureEnvelope,struct,2
+Account and service,HatchStorageRecoveryClient.FailureEnvelope.CodingKeys,enum,2
+Account and service,HatchStorageRecoveryClient.FailureEnvelope.Payload,struct,1
+Account and service,HatchStorageRecoveryClient.FailureEnvelope.Payload.CodingKeys,enum,1
+Account and service,HatchStorageRecoveryClient.SuccessEnvelope,struct,2
+Account and service,HatchStorageRecoveryClient.SuccessEnvelope.CodingKeys,enum,2
+Account and service,HatchStorageRecoveryContent,struct,4
+Account and service,HatchStorageRecoveryDeleteReceipt,struct,5
+Account and service,HatchStorageRecoveryDeleteReceipt.CodingKeys,enum,5
+Account and service,HatchStorageRecoveryEntry,struct,4
+Account and service,HatchStorageRecoveryEntry.CodingKeys,enum,4
+Account and service,HatchStorageRecoveryEntryDeferral,struct,2
+Account and service,HatchStorageRecoveryEntryKind,enum,2
+Account and service,HatchStorageRecoveryError,enum,3
+Account and service,HatchStorageRecoveryListResult,struct,1
+Account and service,HatchStorageRecoveryListResult.CodingKeys,enum,1
+Account and service,HatchStorageRecoveryModel,class,29
+Account and service,HatchStorageRecoveryModel.Phase,enum,5
+Account and service,HatchStorageRecoveryRefusedListRetry,struct,1
+Account and service,HatchStorageRecoveryRow,struct,6
+Account and service,HatchStorageRecoveryServerStatus,enum,8
+Account and service,HatchStorageRecoveryStatus,struct,6
+Account and service,HatchStorageRecoveryStatus.CodingKeys,enum,6
+Account and service,HatchStorageRecoveryTarget,struct,2
+Account and service,HatchStorageRecoveryView,struct,1
+Account and service,HatchSubscriptionChangeAction,enum,3
+Account and service,HatchSystemShareSession,class,2
+Account and service,HatchSystemShareSession.Prepared,struct,4
+Account and service,HatchVMCapability,enum,17
+Account and service,HatchVMContentLaunchSweep,struct,1
+Account and service,HatchVMContentPersistence,class,1
+Account and service,HatchVMContentPersistence.State,struct,2
+Account and service,HatchVMContentPurgeQueue,class,3
+Account and service,HatchVMContentStore,enum,11
+Account and service,HatchVMMigrationState,enum,4
+Account and service,HatchVMRecoveryEnableResult,enum,3
+Account and service,HatchVMRecoveryMachine,struct,6
+Account and service,HatchVMRecoveryMachine.Phase,enum,3
+Account and service,HatchVMRecoveryModel,class,8
+Account and service,HatchVMRecoveryWebContent,enum,0
+Account and service,HatchVMRecoveryWebContent.RiskTier,enum,4
+Account and service,HatchVMRecoveryWebContent.ScreenSource,enum,2
+Account and service,HatchVMReplacement,enum,4
+Account and service,HatchVMReplacement.Refusal,enum,5
+Account and service,HatchVMTrust,struct,4
+Account and service,HatchVMTrustState,struct,4
+Account and service,HatchVMTypeRecord,struct,9
+Account and service,HatchWebAccountOutcome,enum,4
+Account and service,HatchWebAccountProbe,class,16
+Account and service,HatchWebAccountProbe.CookieSnapshot,struct,3
+Account and service,HatchWebAccountReason,enum,3
+Account and service,HatchWebSessionCookieCodec.Failure,enum,2
+Account and service,HatchWebSessionExchange,enum,0
+Account and service,HatchWebSessionExchange.Failure,enum,6
+Account and service,HatchWebSessionExchange.Stage,enum,3
+Account and service,HatchWebSessionPublication.Failure,enum,4
+Account and service,HatchWebSessionRecovery,class,3
+Account and service,HatchWebSessionRecovery.Outcome,enum,5
+Account and service,HatchWebSessionRenewal,enum,0
+Account and service,HatchWebSessionRenewal.NativeSession,struct,3
+Account and service,HatchWebSessionRenewal.VerifiedCandidate,struct,2
+Account and service,HatchWebSessionRenewalCap,struct,7
+Account and service,HatchWebSessionRenewalCap.Hold,enum,3
+Account and service,HatchWebSessionRenewalCap.Key,struct,2
+Account and service,HatchWebSessionTransport,class,0
+Account and service,JarvisWalletNotSent,struct,1
+Account and service,JarvisWalletRequest,struct,4
+Account and service,JarvisWalletTransport,struct,3
+Account and service,JarvisWalletTransport.Target,struct,2
+Account and service,JarvisWalletTransportError,enum,3
+Account and service,KeychainInternalSettingsBackend,class,0
+Account and service,LaunchAtLoginManager,class,4
+Account and service,LaunchAtLoginManager.Snapshot,struct,3
+Account and service,LaunchAtLoginManager.Status,struct,2
+Account and service,LegacyAbraTokenExchanger,enum,0
+Account and service,LegacyAbraTokenExchanger.LoginCredentials,struct,6
+Account and service,LegacyVaultedCookieStore.Owner,struct,3
+Account and service,LegacyVaultedCookieStore.RotationObserver,class,0
+Account and service,LiveCardVaultService,class,7
+Account and service,LockedComputerUseController.ProtectionLease,struct,13
+Account and service,LockedComputerUseController.RequestLease,struct,4
+Account and service,LoginAnalytics,enum,0
+Account and service,LoginAnalytics.Failure,struct,2
+Account and service,LoginInlineWebView,struct,1
+Account and service,LoginLoadingView,struct,4
+Account and service,LoginWindowView,struct,5
+Account and service,MacPasskeyAuthorizer,class,3
+Account and service,MacPasskeyRegistrar,class,3
+Account and service,MacPasskeyRegistrar.RegistrationError,enum,2
+Account and service,MacSecurityKeyAuthorizer,class,3
+Account and service,MailAppleScript.BulkDeleteIdentity,struct,2
+Account and service,MailSecretRedaction,enum,0
+Account and service,MailSecretRedaction.Body,struct,3
+Account and service,ManagedBrowserDebugPortLease,class,2
+Account and service,ManagedBrowserDebugPortLease.State,enum,3
+Account and service,MuseLoginAnimation,struct,3
+Account and service,MuseLoginAnimationContainer,class,6
+Account and service,NativeActivationContent,struct,2
+Account and service,NativeActivationFlowContent,struct,2
+Account and service,NativeActivationPhase,enum,4
+Account and service,NativeLoginClient,enum,0
+Account and service,NativeLoginClient.HTTPFailure,struct,3
+Account and service,NativeLoginClient.ResponseError,enum,4
+Account and service,NativeLoginClient.Tokens,struct,2
+Account and service,NativeLoginContent,struct,1
+Account and service,NativeSavedAccountCoordinator,class,8
+Account and service,NativeSavedAccountCoordinator.CachedNonces,struct,2
+Account and service,NativeSavedAccountCoordinator.OptOutResult,enum,3
+Account and service,NativeSavedAccountCoordinator.SetupFlight,class,4
+Account and service,NativeSavedAccountKeychain,struct,4
+Account and service,NativeSavedAccountNamespace,struct,4
+Account and service,NativeSavedAccountNamespace.CodingKeys,enum,4
+Account and service,NativeSavedAccountNonces,struct,1
+Account and service,NativeSavedAccountNonces.Entry,struct,3
+Account and service,NativeSavedAccountProvisionTicket,struct,5
+Account and service,NativeSavedAccountStore,class,11
+Account and service,NativeSavedAccountStore.Payload,struct,3
+Account and service,NativeSavedAccountStore.Payload.CodingKeys,enum,3
+Account and service,NativeSavedAccountStore.Record,struct,5
+Account and service,NativeSavedAccountStore.Record.CodingKeys,enum,5
+Account and service,NativeSavedAccountStore.Reservation,struct,2
+Account and service,NativeSavedAccountStoreError,enum,9
+Account and service,ObservedSelfActivation,struct,1
+Account and service,PendingPasskeyUpsell,struct,2
+Account and service,PostAuthPasskeyUpsell,class,10
+Account and service,PostAuthPasskeyUpsell.Dependencies,struct,9
+Account and service,PostAuthPasskeyUpsellEntry,enum,1
+Account and service,PostAuthPasskeyUpsellOverlay,struct,1
+Account and service,QPLVoiceCallSessionMarker,class,1
+Account and service,QuickChatModelLockCard,struct,2
+Account and service,RememberedLoginStore,enum,0
+Account and service,RememberedLoginStore.Observation,class,3
+Account and service,RememberedLoginStore.Observer,class,0
+Account and service,SelfActivationContainment,enum,0
+Account and service,SelfActivationContainment.Outcome,struct,3
+Account and service,SelfActivationContainment.SpaceCapture,struct,3
+Account and service,SelfActivationContainment.Target,struct,3
+Account and service,SelfActivationLatch,struct,2
+Account and service,SelfActivationRestore,enum,0
+Account and service,SelfActivationRestore.Key,struct,2
+Account and service,SelfActivationRestore.Watches,struct,1
+Account and service,SessionRefreshOutcome,enum,3
+Account and service,SessionTokenOutcome,enum,4
+Account and service,SessionlessRuntimeInstallRetry,struct,1
+Account and service,SessionsUpdatedEvent,struct,2
+Account and service,ShortcutRecordingSession,class,2
+Account and service,SigningInCoverView,struct,2
+Account and service,StuckCredentialStreak,struct,1
+Account and service,SwitchingVMView,struct,2
+Account and service,SystemPermissionAuthorization,enum,5
+Account and service,SystemRunInvocationWorkspace.Identity,struct,3
+Account and service,TargetSelfActivation,enum,0
+Account and service,TargetSelfActivation.Placement,enum,4
+Account and service,TokenStorage,enum,0
+Account and service,TokenStorage.ReadError,enum,2
+Account and service,TokenStorage.RolloutError,enum,2
+Account and service,TokenStorage.RolloutInspection,enum,2
+Account and service,TokenStorage.RolloutMode,enum,3
+Account and service,TypingHold.Release,enum,2
+Account and service,URLSessionCandidateDelegate,class,1
+Account and service,URLSessionVoyagerWebSocketTask,class,3
+Account and service,UserInputAttribution.Activation,struct,3
+Account and service,UserSettingsStore.LegacySessionBootstrap,class,6
+Account and service,VMClassification,enum,3
+Account and service,VMLeaseErrorView,struct,1
+Account and service,VMNoiseDictationBackend,class,2
+Account and service,VMNoiseDictationError,enum,4
+Account and service,VMNoiseDictationInbox,class,2
+Account and service,VMNoiseDictationInbox.Event,enum,4
+Account and service,VMNoiseDictationRoute,struct,2
+Account and service,VMNoiseDictationSession,class,31
+Account and service,VMSession,struct,12
+Account and service,VMSession.CodingKeys,enum,12
+Account and service,VMSwitchUIState,class,4
+Account and service,VMSwitchUIState.FrameHold,enum,3
+Account and service,VMSwitchUIState.Phase,enum,3
+Account and service,VanillaApprovalScheduler.Card,struct,8
+Account and service,VaultedCookieStore,enum,0
+Account and service,VaultedCookieStore.Binding,struct,3
+Account and service,VaultedCookieStore.Owner,struct,5
+Account and service,VaultedCookieStore.RotationObserver,class,0
+Account and service,VaultedCookieStore.StableRejection,struct,1
+Account and service,VoiceCallCardPlaceholder,struct,8
+Account and service,VoiceCallChatResubscription,enum,0
+Account and service,VoiceCallChatResubscription.Outcome,enum,4
+Account and service,VoiceCallChatResubscriptionFilter,struct,5
+Account and service,VoiceCallChatResubscriptionFilter.Fingerprint,struct,2
+Account and service,VoiceCallGatewayClient.Error,enum,4
+Account and service,VoiceCallGatewayHold,struct,4
+Account and service,VoiceCallGatewayIdentity,struct,3
+Account and service,VoiceCallJarvisIdentity,struct,4
+Account and service,VoiceCallPillCard,struct,15
+Account and service,VoiceCallPreConnectDictation,class,11
+Account and service,VoiceCallPreConnectDictation.State,enum,3
+Account and service,VoiceCallPreConnectDictation.Update,enum,2
+Account and service,VoiceCallPreConnectPreview,class,7
+Account and service,VoiceCallPreConnectPreview.Shown,struct,2
+Account and service,VoiceCallPreConnectSpeechDetector,struct,11
+Account and service,VoiceCallPreConnectSpeechReporter,class,3
+Account and service,VoiceCallPreConnectSpeechReporter.Delivery,struct,4
+Account and service,VoiceCallReconnectEpisodes,struct,7
+Account and service,VoiceCallReconnectEpisodes.Cause,enum,4
+Account and service,VoiceCallReconnectEpisodes.Episode,struct,9
+Account and service,VoiceCallReconnectEpisodes.Open,struct,9
+Account and service,VoiceCallReconnectEpisodes.Outcome,enum,2
+Account and service,VoiceCallReconnectRecoveryCheck,class,3
+Account and service,VoiceCallReconnectRecoveryCheck.CallState,enum,3
+Account and service,VoiceCallReconnectingCover,struct,3
+Account and service,VoiceCallReconnectingSpinner,struct,3
+Account and service,VoiceCallRecovery,struct,4
+Account and service,VoiceCallSessionEndWriter,class,3
+Account and service,VoiceCallSessionEndWriter.Pending,struct,4
+Account and service,VoiceCallSessionEnvironment,struct,11
+Account and service,VoiceCallSessionMarkerTracker,class,7
+Account and service,VoiceCallSessionPolicy,enum,0
+Account and service,VoiceCallSessionPolicy.Cause,enum,28
+Account and service,VoiceCallSessionPolicy.End,struct,3
+Account and service,VoiceCallSessionPolicy.FieldValue,enum,3
+Account and service,VoiceCallSessionPolicy.JoinState,enum,4
+Account and service,VoiceCallSessionPolicy.Report,struct,4
+Account and service,VoiceCallSessionPolicy.Result,enum,3
+Account and service,VoiceCallSessionTimeline,struct,53
+Account and service,VoiceCallSurfaceController.ResizeSession,struct,5
+Account and service,VoyagerDuplexASRSession,class,62
+Account and service,VoyagerDuplexASRSession.Environment,struct,9
+Account and service,VoyagerMacDictationResume.Token,struct,3
+Account and service,WalletManagementGate,enum,0
+Account and service,WalletManagementGate.WindowKey,struct,1
+Account and service,WebSignUpReturnLedger,class,7
+Account and service,WebSignUpReturnLedger.Open,struct,3
+Account and service,WhatsAppReader.AuthorizedChats,class,2
+Browser and control,AXBrowserOriginReader,class,4
+Browser and control,ActionScreenEffects,enum,0
+Browser and control,ActionScreenEffects.FrontApp,struct,3
+Browser and control,ActionScreenEffects.Placement,enum,3
+Browser and control,AutomationGrantFlow,struct,9
+Browser and control,AutomationGrantFlow.LaunchResult,enum,4
+Browser and control,AutomationGrantFlow.Outcome,enum,4
+Browser and control,AutomationGrantFlow.Result,struct,3
+Browser and control,AutomationGrantFlow.Unavailable,enum,3
+Browser and control,AutomationGrantReading,enum,4
+Browser and control,AutomationGrantSingleFlight,class,2
+Browser and control,AutomationPermissionProvider,class,3
+Browser and control,AutomationPermissionProvider.InFlight,struct,4
+Browser and control,BackgroundComputerControl,class,117
+Browser and control,BackgroundComputerControl.AXDispatchNote,struct,3
+Browser and control,BackgroundComputerControl.CannotCompletePress,struct,1
+Browser and control,BackgroundComputerControl.ChromeKeyboardTarget,enum,2
+Browser and control,BackgroundComputerControl.ChromeOmnibox,struct,4
+Browser and control,BackgroundComputerControl.ChromeWebTextField,struct,6
+Browser and control,BackgroundComputerControl.ClickExpectation,struct,5
+Browser and control,BackgroundComputerControl.FollowBaseline,struct,3
+Browser and control,BackgroundComputerControl.GeometryRefusal,enum,2
+Browser and control,BackgroundComputerControl.NativePopupClickRefusal,struct,2
+Browser and control,BackgroundComputerControl.NumberedTextTarget,struct,10
+Browser and control,BackgroundComputerControl.OffViewTarget,struct,3
+Browser and control,BackgroundComputerControl.OpenPanelNode,struct,8
+Browser and control,BackgroundComputerControl.OptionState,struct,3
+Browser and control,BackgroundComputerControl.PopupWindowListPick,enum,3
+Browser and control,BackgroundComputerControl.PopupWindowListPickResult,struct,5
+Browser and control,BackgroundComputerControl.PressFingerprint,struct,5
+Browser and control,BackgroundComputerControl.SheetButtonPress,struct,3
+Browser and control,BackgroundComputerControl.SheetButtonTraits,struct,7
+Browser and control,BackgroundComputerControl.SidebarRowSelection,enum,2
+Browser and control,BackgroundComputerControl.SidebarRowTarget,struct,6
+Browser and control,BackgroundComputerControl.TargetWindowReads,struct,7
+Browser and control,BackgroundComputerControl.TextCellAnchor,struct,4
+Browser and control,BackgroundComputerControl.TypeaheadContext,struct,5
+Browser and control,BackgroundComputerControl.TypeaheadMatch,enum,4
+Browser and control,BackgroundComputerControl.TypeaheadOutcome,enum,4
+Browser and control,BackgroundComputerControl.VirtualDisplayWindow,struct,6
+Browser and control,BackgroundComputerCursor,class,4
+Browser and control,BackgroundComputerCursor.Presence,class,20
+Browser and control,BackgroundComputerCursorGlyph,struct,1
+Browser and control,BackgroundComputerCursorHost,enum,0
+Browser and control,BackgroundComputerCursorHost.Host,struct,3
+Browser and control,BackgroundComputerCursorHost.Window,struct,5
+Browser and control,BackgroundComputerCursorOverlay,struct,14
+Browser and control,BackgroundComputerObservationStore,struct,7
+Browser and control,BackgroundComputerObservationStore.Evicted,struct,4
+Browser and control,BackgroundComputerObservationStore.Evicted.Control,struct,3
+Browser and control,BackgroundComputerObservationStore.Kind,enum,2
+Browser and control,BackgroundComputerObservationStore.Snapshot,struct,5
+Browser and control,BackgroundComputerObservationStore.WindowKey,struct,3
+Browser and control,BackgroundComputerRuntime,struct,2
+Browser and control,BackgroundComputerRuntime.Action,struct,5
+Browser and control,BackgroundComputerRuntime.Adapter,struct,9
+Browser and control,BackgroundComputerRuntime.Result,struct,3
+Browser and control,BackgroundComputerTargetSnapshot,struct,2
+Browser and control,BackgroundComputerTargetSnapshot.AttributeRead,struct,3
+Browser and control,BackgroundComputerTargetSnapshot.Document,struct,2
+Browser and control,BackgroundComputerTargetSnapshot.ValidationError,struct,2
+Browser and control,BackgroundComputerTargetSnapshot.ValidationError.Kind,enum,3
+Browser and control,BlockedAppEntry,struct,3
+Browser and control,BlockedAppEntry.CodingKeys,enum,3
+Browser and control,BlockedAppPicker.PanelDelegate,class,0
+Browser and control,BlockedAppRefusal,struct,3
+Browser and control,BlockedAppRefusal.Reason,enum,23
+Browser and control,BlockedAppRefusal.Source,enum,4
+Browser and control,BlockedAppRow,struct,3
+Browser and control,BlockedAppsRules,class,14
+Browser and control,BlockedAppsRules.RulesSignature,struct,4
+Browser and control,BlockedAppsRules.RulesSignature.Gate,enum,2
+Browser and control,BlockedAppsService,class,2
+Browser and control,BlockedAppsUserRules,struct,2
+Browser and control,BlockedAppsUserRules.CodingKeys,enum,2
+Browser and control,BlockedSitesService,class,3
+Browser and control,BlockedSitesService.GuardedState,struct,5
+Browser and control,BlockedSitesService.Rules,struct,2
+Browser and control,BlockingScreen,struct,3
+Browser and control,BrowserApplicationRegistry,class,8
+Browser and control,BrowserNodeBlocklistCheck,class,0
+Browser and control,BrowserNodeBlocklistFilter,class,5
+Browser and control,BrowserNodeBlocklistFilter.Failure,struct,1
+Browser and control,BrowserNodeBlocklistFilter.Manifest,struct,3
+Browser and control,BrowserNodeBlocklistFilter.Manifest.CodingKeys,enum,3
+Browser and control,BrowserNodeBlocklistFilter.Metadata,struct,4
+Browser and control,BrowserNodeBlocklistFilter.Metadata.CodingKeys,enum,4
+Browser and control,BrowserNodeCarrier,struct,5
+Browser and control,BrowserNodeCarrier.Failure,enum,2
+Browser and control,BrowserNodeChromium,class,8
+Browser and control,BrowserNodeChromium.Capture,struct,6
+Browser and control,BrowserNodeChromium.LaunchError,enum,3
+Browser and control,BrowserNodeChromium.SensitiveLayout,struct,3
+Browser and control,BrowserNodeChromium.SensitiveLayout.CodingKeys,enum,3
+Browser and control,BrowserNodeChromium.Target,struct,3
+Browser and control,BrowserNodeCommandHandler,struct,0
+Browser and control,BrowserNodeEndpoint,class,18
+Browser and control,BrowserNodeEndpoint.InstalledPolicy,struct,2
+Browser and control,BrowserNodeEndpoint.PageRequest,enum,3
+Browser and control,BrowserNodeEndpoint.PreviewWatch,class,6
+Browser and control,BrowserNodeEndpoint.TaskRun,class,20
+Browser and control,BrowserNodeEndpoint.WatchKey,struct,2
+Browser and control,BrowserNodeRegistration,enum,0
+Browser and control,BrowserNodeRegistration.Choice,enum,3
+Browser and control,BrowserNodeRequestError,struct,2
+Browser and control,BrowserNodeScreen,class,22
+Browser and control,BrowserPresentationWatch,class,7
+Browser and control,BrowserRuntimeArchitecture,enum,2
+Browser and control,BrowserRuntimeAttemptFailure,struct,5
+Browser and control,BrowserRuntimeAutoInstallRetry,class,3
+Browser and control,BrowserRuntimeError,enum,9
+Browser and control,BrowserRuntimeInstallStage,enum,6
+Browser and control,BrowserRuntimeInstallTrace,class,2
+Browser and control,BrowserRuntimeInstallTrace.Snapshot,struct,6
+Browser and control,BrowserRuntimeInstallation,struct,5
+Browser and control,BrowserRuntimeInstallation.CodingKeys,enum,5
+Browser and control,BrowserRuntimeLayout,struct,1
+Browser and control,BrowserRuntimeManager,class,5
+Browser and control,BrowserRuntimeManager.Installed,struct,3
+Browser and control,BrowserRuntimeManager.State,enum,5
+Browser and control,BrowserRuntimeTelemetry,enum,0
+Browser and control,BrowserRuntimeTelemetry.Row,struct,3
+Browser and control,BrowserSiteGuard,enum,0
+Browser and control,BrowserSiteGuard.Inspector,class,1
+Browser and control,BrowserSiteGuard.Inspector.Block,struct,3
+Browser and control,BrowserSiteGuard.Inspector.BlockVerdict,enum,2
+Browser and control,BrowserSiteGuard.Inspector.WindowVerdict,enum,3
+Browser and control,BrowserSiteGuard.Snapshot,struct,3
+Browser and control,ChromeAgentTab,enum,0
+Browser and control,ChromeAgentTab.Before,struct,2
+Browser and control,ChromeAgentTab.Decision,struct,2
+Browser and control,ChromeAgentTab.Report,struct,7
+Browser and control,ChromeAgentTab.Stamp,enum,3
+Browser and control,ChromeAgentTab.TabRead,enum,2
+Browser and control,ChromeAgentTab.TabWindow,struct,4
+Browser and control,ChromeAgentTab.Target,struct,3
+Browser and control,ChromeAgentTabStore,class,4
+Browser and control,ChromeAgentTabStore.Entry,struct,4
+Browser and control,ChromeCameForwardStore,class,2
+Browser and control,ChromeCameForwardStore.Record,struct,2
+Browser and control,ChromeCookieRewrap,enum,0
+Browser and control,ChromeCookieRewrap.EncryptedColumn,struct,4
+Browser and control,ChromeExtensionBackgroundLaunchPolicy,enum,0
+Browser and control,ChromeExtensionBackgroundLaunchPolicy.Inputs,struct,5
+Browser and control,ChromeExtensionBackgroundLaunchPolicy.State,enum,4
+Browser and control,ChromeExtensionUpsellAutoShow,class,6
+Browser and control,ChromeExtensionUpsellAutoShowPolicy,enum,0
+Browser and control,ChromeExtensionUpsellAutoShowPolicy.Decision,enum,3
+Browser and control,ChromeExtensionUpsellAutoShowPolicy.Inputs,struct,14
+Browser and control,ChromeImportedData.ReadError,struct,1
+Browser and control,ChromeOffSpaceURL.Refused,struct,0
+Browser and control,ChromeOffSpaceURL.Stop,struct,1
+Browser and control,ChromeTabNavigation,enum,0
+Browser and control,ChromeTabNavigation.AutomationPermission,enum,5
+Browser and control,ChromeTabNavigation.ConsentRequest,class,2
+Browser and control,ChromeTabNavigation.ResumeOnce,class,2
+Browser and control,ChromeTabNavigation.ScriptError,struct,2
+Browser and control,ChromeTabNavigation.Window,struct,4
+Browser and control,ComputerActionEvidenceScope,struct,6
+Browser and control,ComputerActionEvidenceStore,class,4
+Browser and control,ComputerActionEvidenceStore.Record,struct,11
+Browser and control,ComputerActionEvidenceStore.State,struct,3
+Browser and control,ComputerBrowserBaseline,class,1
+Browser and control,ComputerClickedControl,struct,4
+Browser and control,ComputerControl,class,2
+Browser and control,ComputerControlActionKind,enum,15
+Browser and control,ComputerControlActionLine,struct,4
+Browser and control,ComputerControlActivity,class,44
+Browser and control,ComputerControlActivity.HeldSelection,struct,4
+Browser and control,ComputerControlAdmission,class,3
+Browser and control,ComputerControlAdmission.AdmitStep,enum,3
+Browser and control,ComputerControlAdmission.Holder,struct,4
+Browser and control,ComputerControlAdmission.Occupancy,enum,3
+Browser and control,ComputerControlAdmission.State,struct,3
+Browser and control,ComputerControlBatchedActionError,struct,2
+Browser and control,ComputerControlBusy,struct,1
+Browser and control,ComputerControlButtonMenuBehavior,enum,2
+Browser and control,ComputerControlButtonMenuRequest,struct,3
+Browser and control,ComputerControlCancellation,class,2
+Browser and control,ComputerControlCancellation.AbandonedRequest,struct,3
+Browser and control,ComputerControlCancellation.MutationGate,struct,3
+Browser and control,ComputerControlCancellation.State,struct,17
+Browser and control,ComputerControlCancellation.UnfencedLift,struct,3
+Browser and control,ComputerControlCancellation.UnknownOutcome,struct,5
+Browser and control,ComputerControlChildWindowLink,struct,4
+Browser and control,ComputerControlChildWindowLink.Kind,enum,3
+Browser and control,ComputerControlConcurrency,class,1
+Browser and control,ComputerControlConcurrency.State,struct,3
+Browser and control,ComputerControlConcurrency.Turn,struct,3
+Browser and control,ComputerControlConcurrency.Window,struct,2
+Browser and control,ComputerControlContentSignature,struct,2
+Browser and control,ComputerControlDesktopAccess,class,1
+Browser and control,ComputerControlDesktopAccess.State,enum,4
+Browser and control,ComputerControlDispatchState,class,3
+Browser and control,ComputerControlDrag,enum,0
+Browser and control,ComputerControlDrag.Move,struct,2
+Browser and control,ComputerControlDrag.Plan,struct,4
+Browser and control,ComputerControlError,enum,23
+Browser and control,ComputerControlExecution,enum,0
+Browser and control,ComputerControlExecution.Context,struct,6
+Browser and control,ComputerControlExecution.LaunchApp,struct,3
+Browser and control,ComputerControlExecution.LaunchDenied,struct,0
+Browser and control,ComputerControlExecutionError,enum,19
+Browser and control,ComputerControlFill,enum,0
+Browser and control,ComputerControlFill.Candidate,struct,2
+Browser and control,ComputerControlFill.Field,struct,3
+Browser and control,ComputerControlFill.Target,enum,2
+Browser and control,ComputerControlForegroundHold,struct,3
+Browser and control,ComputerControlForegroundIntent,struct,5
+Browser and control,ComputerControlForegroundKeyboardInput,enum,2
+Browser and control,ComputerControlForegroundOperation,enum,9
+Browser and control,ComputerControlForegroundOrigin,struct,2
+Browser and control,ComputerControlForegroundPermit,class,8
+Browser and control,ComputerControlForegroundRestorationFailure,enum,2
+Browser and control,ComputerControlForegroundStep,enum,3
+Browser and control,ComputerControlInvokeAnswer,enum,0
+Browser and control,ComputerControlInvokeAnswer.Cause,enum,2
+Browser and control,ComputerControlInvokeAnswer.Hooks,struct,2
+Browser and control,ComputerControlInvokeAnswer.Pending,class,10
+Browser and control,ComputerControlInvokeAnswer.Pending.State,enum,3
+Browser and control,ComputerControlInvokeAnswer.WorkTask,class,3
+Browser and control,ComputerControlLaunchObservation,struct,2
+Browser and control,ComputerControlLaunchWindow,enum,4
+Browser and control,ComputerControlMusicSearchSubmit,struct,7
+Browser and control,ComputerControlPIPCapture,class,26
+Browser and control,ComputerControlPIPChromeHeightKey,struct,0
+Browser and control,ComputerControlPIPController,class,27
+Browser and control,ComputerControlPIPController.ActivityState,struct,8
+Browser and control,ComputerControlPIPController.Drag,struct,6
+Browser and control,ComputerControlPIPController.Movement,struct,7
+Browser and control,ComputerControlPIPCursorOverlay,struct,4
+Browser and control,ComputerControlPIPDragSurface,struct,7
+Browser and control,ComputerControlPIPDragSurface.DragView,class,7
+Browser and control,ComputerControlPIPFrameGeometry,struct,2
+Browser and control,ComputerControlPIPGroupFrame,struct,5
+Browser and control,ComputerControlPIPGroupLayout,struct,4
+Browser and control,ComputerControlPIPMotion,enum,0
+Browser and control,ComputerControlPIPMotion.Edge,enum,2
+Browser and control,ComputerControlPIPMotion.VelocityHistory,struct,1
+Browser and control,ComputerControlPIPPlacement,class,6
+Browser and control,ComputerControlPIPResizeOverlay,class,2
+Browser and control,ComputerControlPIPStreamOutput,class,8
+Browser and control,ComputerControlPIPStreamPressure,class,11
+Browser and control,ComputerControlPIPView,struct,20
+Browser and control,ComputerControlPIPView.Control,enum,3
+Browser and control,ComputerControlPopupIntent,struct,6
+Browser and control,ComputerControlPreviewHold,struct,1
+Browser and control,ComputerControlPreviewHold.Window,struct,2
+Browser and control,ComputerControlPreviewLines,struct,4
+Browser and control,ComputerControlQuirk,struct,18
+Browser and control,ComputerControlRaisePolicy.Blocker,enum,4
+Browser and control,ComputerControlRequest,enum,0
+Browser and control,ComputerControlRequest.MissingFields,struct,5
+Browser and control,ComputerControlRequest.Payload,enum,4
+Browser and control,ComputerControlRequestSignals,class,3
+Browser and control,ComputerControlRequestSignals.Counts,struct,11
+Browser and control,ComputerControlSelectedWindow,struct,3
+Browser and control,ComputerControlSettleStep,struct,11
+Browser and control,ComputerControlStaleCause,enum,4
+Browser and control,ComputerControlSyntheticInputBreaker,class,1
+Browser and control,ComputerControlSyntheticInputBreaker.Preparation,struct,3
+Browser and control,ComputerControlSyntheticInputBreaker.State,struct,3
+Browser and control,ComputerControlSyntheticInputBreaker.Trip,struct,3
+Browser and control,ComputerControlTargetTransition,enum,3
+Browser and control,ComputerControlTargetTransitionState,struct,8
+Browser and control,ComputerControlTextConfirmationFailure,enum,6
+Browser and control,ComputerControlTextInsertion,enum,0
+Browser and control,ComputerControlTextInsertion.Snapshot,struct,2
+Browser and control,ComputerControlTiming,class,5
+Browser and control,ComputerControlTypedTextScope,enum,2
+Browser and control,ComputerControlUnconfirmedDispatch,struct,8
+Browser and control,ComputerControlUnconfirmedDispatch.Operation,enum,5
+Browser and control,ComputerControlUserTurn,struct,3
+Browser and control,ComputerControlUserTurn.Lifted,struct,2
+Browser and control,ComputerControlUserTurn.Stop,struct,2
+Browser and control,ComputerControlWebGridAnchor,enum,0
+Browser and control,ComputerControlWebGridAnchor.Node,struct,5
+Browser and control,ComputerControlWindowAttributes,struct,10
+Browser and control,ComputerControlWindowBaseline,struct,1
+Browser and control,ComputerControlWindowBinding,struct,7
+Browser and control,ComputerControlWindowLayer,enum,0
+Browser and control,ComputerControlWindowLayer.AXFacts,struct,4
+Browser and control,ComputerControlWindowMetadata,struct,4
+Browser and control,ComputerControlWindowPlacement,enum,6
+Browser and control,ComputerControlWindowSelectionMiss,enum,5
+Browser and control,ComputerControlWindowTransitionAttempt,struct,2
+Browser and control,ComputerEvidenceCaptureCompletion,class,5
+Browser and control,ComputerFocusReader.Gate,class,3
+Browser and control,ComputerManagementMonitor,class,11
+Browser and control,ComputerManagementState,enum,3
+Browser and control,ComputerObservationContent,enum,3
+Browser and control,ComputerObservationControl,struct,7
+Browser and control,ComputerObservationRead,struct,7
+Browser and control,ComputerOpenSurfaces,enum,0
+Browser and control,ComputerOpenSurfaces.ListedSurface,struct,3
+Browser and control,ComputerOpenSurfaces.Member,struct,4
+Browser and control,ComputerPointerClick,struct,3
+Browser and control,ComputerReceiptElementDelta,class,1
+Browser and control,ComputerReceiptElementDelta.Baseline,struct,3
+Browser and control,ComputerStepCleanupTracker,class,4
+Browser and control,ComputerUseTelemetryLedger,class,6
+Browser and control,ComputerUseTelemetryLedger.Event,struct,2
+Browser and control,ComputerUseTelemetryLedger.Stretch,struct,6
+Browser and control,ComputerUseWorkState,struct,1
+Browser and control,ComputerVisualBaseline,class,1
+Browser and control,ControlReadback,class,3
+Browser and control,ControlReadback.Reading,struct,2
+Browser and control,DebugConsoleKeyCapture,struct,0
+Browser and control,DebugConsoleKeyCapture.Coordinator,class,2
+Browser and control,DescriptorBoundMutation,enum,0
+Browser and control,DescriptorBoundMutation.Folder,class,2
+Browser and control,DescriptorBoundMutation.LeftAtSource,struct,0
+Browser and control,DescriptorBoundMutation.Missing,struct,0
+Browser and control,DescriptorBoundMutation.PartialCopy,struct,1
+Browser and control,DescriptorBoundMutation.ProtectedItem,struct,1
+Browser and control,DescriptorBoundMutation.Refused,struct,1
+Browser and control,DescriptorBoundMutation.Source,class,4
+Browser and control,DescriptorBoundMutation.TargetChanged,struct,0
+Browser and control,DescriptorBoundMutation.TooDeep,struct,0
+Browser and control,DescriptorBoundMutation.TooLarge,struct,0
+Browser and control,DeviceRecipientAppleScript,enum,0
+Browser and control,EmbedUiControlCommandHandler,struct,4
+Browser and control,EmbedUiControlCommandStore,class,1
+Browser and control,EmbedUiControlInvokeBroker,class,3
+Browser and control,EmbedUiControlInvokeBroker.Waiter,struct,3
+Browser and control,EmbedUiControlTarget,struct,2
+Browser and control,EndoNodePermissionGatingAdapter,struct,0
+Browser and control,EndoSpaceOverlayController,class,14
+Browser and control,EndoSpaceOverlayController.SlugHistory,struct,2
+Browser and control,FeaturedAppPermissionFailure,enum,12
+Browser and control,FirstRunFeaturePermission,struct,3
+Browser and control,FirstRunLocalApp,struct,3
+Browser and control,FirstRunPermissionRow,struct,6
+Browser and control,FirstRunScreen,enum,4
+Browser and control,FocusGuardControlScope,struct,2
+Browser and control,FullScreenCapableWindowConfigurator,struct,0
+Browser and control,FullScreenCapableWindowConfigurator.Coordinator,class,1
+Browser and control,GlassFullScreenKey,struct,0
+Browser and control,HALCaptureError,enum,2
+Browser and control,HALInputCapture,class,18
+Browser and control,HALInputCapture.ShutdownTimings,struct,6
+Browser and control,HatchBrowserExtensionReport,struct,2
+Browser and control,HatchChromeExtensionLink,class,29
+Browser and control,HatchChromeExtensionLink.DescriptorCloser,class,2
+Browser and control,HatchChromeExtensionLink.Peer,class,14
+Browser and control,HatchChromeExtensionLink.PendingShow,struct,3
+Browser and control,HatchChromeExtensionLink.PreviewWatch,struct,5
+Browser and control,HatchChromeExtensionLink.RowStatus,enum,4
+Browser and control,HatchLinkedBrowser,struct,4
+Browser and control,HatchSettingsWindowController,class,0
+Browser and control,HatchStatusChromePresentation,struct,3
+Browser and control,HatchStatusChromeState,enum,5
+Browser and control,HatchUnavailableScreenHold,struct,1
+Browser and control,LockedComputerUseController,class,50
+Browser and control,LockedComputerUseController.Choice,enum,3
+Browser and control,LockedComputerUseController.Failure,enum,4
+Browser and control,LockedComputerUseController.GuardianRefusal,struct,1
+Browser and control,LockedComputerUseController.RequestCompletion,struct,3
+Browser and control,LockedComputerUseController.ReturnWitness,struct,3
+Browser and control,LockedComputerUseController.Status,enum,6
+Browser and control,ManagedBrowserDebugPortStore,class,1
+Browser and control,ManagedBrowserDebugPorts,struct,3
+Browser and control,MicSendControls,struct,11
+Browser and control,PermissionItem,struct,5
+Browser and control,PermissionManager,class,21
+Browser and control,PermissionProbeChildCrashLatch,class,3
+Browser and control,PermissionProbeChildCrashLatch.Backoff,struct,2
+Browser and control,PermissionPrompt,enum,0
+Browser and control,PermissionPrompt.Destination,enum,2
+Browser and control,PermissionWindowReturn,class,1
+Browser and control,PermissionsContent,struct,6
+Browser and control,PermissionsWindowView,struct,0
+Browser and control,PreparedComputerControlAction,struct,5
+Browser and control,ScreenAwakeLinger,struct,5
+Browser and control,ScreenCapture,class,3
+Browser and control,ScreenCaptureError,enum,8
+Browser and control,ScreenPermissionProcessRunner,class,10
+Browser and control,ScreenPixelSampler.EquivalenceCache,class,2
+Browser and control,ScreenPixelSampler.InvalidPoints,struct,1
+Browser and control,ScreenRecordingWindow,struct,3
+Browser and control,ScreenSnapshot,struct,4
+Browser and control,ScrollValueControl,enum,0
+Browser and control,ScrollValueControl.Reading,struct,3
+Browser and control,SystemCaptureWindows,enum,0
+Browser and control,SystemCaptureWindows.Window,struct,3
+Browser and control,SystemPermission,enum,13
+Browser and control,SystemPermissionAdapter,struct,5
+Browser and control,SystemPermissionMonitor,class,13
+Browser and control,SystemPermissionMonitor.Operation,enum,2
+Browser and control,SystemPermissionObservation,struct,5
+Browser and control,SystemPermissionSnapshot,struct,2
+Browser and control,SystemPermissionSnapshotStore,class,2
+Browser and control,SystemPermissionState,enum,4
+Browser and control,SystemRunActivityEntry,struct,13
+Browser and control,SystemRunActivityEntry.CodingKeys,enum,13
+Browser and control,SystemRunActivityEntry.Decision,enum,6
+Browser and control,SystemRunActivityEntry.Kind,enum,5
+Browser and control,SystemRunActivityEntry.Outcome,enum,6
+Browser and control,SystemRunActivityLog,class,2
+Browser and control,SystemRunActivityLog.Loaded,struct,2
+Browser and control,SystemRunActivityLog.State,struct,2
+Browser and control,SystemRunConsentPolicy.SingleUseApproval,class,2
+Browser and control,SystemRunInvocationWorkspace,class,10
+Browser and control,SystemRunInvocationWorkspace.CleanupResult,enum,3
+Browser and control,SystemRunInvocationWorkspace.Failure,enum,5
+Browser and control,WorkspaceFullscreenObserver,class,7
+Chat and work,AgentActivityByRoot,struct,2
+Chat and work,AgentActivityCode,enum,7
+Chat and work,AgentKeySighting,class,2
+Chat and work,AgentMode,struct,5
+Chat and work,AgentModeRow,struct,5
+Chat and work,AgentPickerButton,struct,6
+Chat and work,AgentPopups.Route,enum,3
+Chat and work,AgentProbeOutcome,class,1
+Chat and work,AgentVirtualDisplay,class,5
+Chat and work,AmbientAvatarView,struct,7
+Chat and work,AmbientAvatarView.AvatarSize,enum,2
+Chat and work,ApprovalOutcome,enum,5
+Chat and work,ApprovalRecord,struct,4
+Chat and work,AvatarActivityVariant,class,4
+Chat and work,AvatarManager,class,34
+Chat and work,AvatarManager.AssetKind,enum,8
+Chat and work,AvatarPlayer,class,4
+Chat and work,AvatarView,struct,9
+Chat and work,ChatComposerView,struct,32
+Chat and work,ChatEventRow,struct,15
+Chat and work,ChatMessage,struct,29
+Chat and work,ChatMessage.CodingKeys,enum,29
+Chat and work,ChatPanel,class,23
+Chat and work,ChatStreamItem,enum,3
+Chat and work,ClientToolStatus,enum,4
+Chat and work,ComposerDraftState,class,2
+Chat and work,ComposerFocusRegistry,class,1
+Chat and work,ComposerFocusRegistry.Entry,class,4
+Chat and work,ComposerFocusRegistry.Priority,enum,2
+Chat and work,ComposerNSTextView,class,9
+Chat and work,ComposerScrollView,class,0
+Chat and work,ComposerSendOutcome,enum,3
+Chat and work,ComposerSurfaceContext,enum,3
+Chat and work,ComposerTextEditorRepresentable,struct,15
+Chat and work,ComposerTextEditorRepresentable.Coordinator,class,9
+Chat and work,ConversationCache,class,13
+Chat and work,ConversationCache.CacheStats,struct,4
+Chat and work,ConversationCache.CachedConversation,struct,2
+Chat and work,DebugLogger.PendingStreamDiskBatch,struct,3
+Chat and work,DeltaAgentStatusEvent,struct,7
+Chat and work,EndoMosaicByteFetchTask,class,1
+Chat and work,EndoNodeHistory,enum,0
+Chat and work,EndoNodeHistoryAppStateProvider,class,1
+Chat and work,EndoSpaceOverlayHostView,class,0
+Chat and work,EndoSpaceOverlayStamp,struct,4
+Chat and work,EndoSpaceStageView,class,4
+Chat and work,EndoSpaceViewport,struct,10
+Chat and work,EndoSpaceWeakMessageProxy,class,1
+Chat and work,EndoSpaceWebView,class,44
+Chat and work,EndoSpaceWebView.Failure,struct,4
+Chat and work,EndoSpaceWebView.Failure.ContentRulesError,enum,3
+Chat and work,EndoSpaceWebView.Failure.Reason,enum,9
+Chat and work,EndoSpaceWebView.LoadRequest,struct,4
+Chat and work,EndoSpaceWebView.LoadState,enum,4
+Chat and work,EndoSpaceWebView.LoadTrigger,enum,8
+Chat and work,EndoSpaceWebView.StallAnchor,struct,6
+Chat and work,EndoSpacesRequestScope,struct,3
+Chat and work,EndoSpacesSchemeHandler,class,8
+Chat and work,EndoSpacesSchemeHandler.ActiveTask,struct,7
+Chat and work,EndoSpacesSchemeHandler.DocumentFailure,struct,5
+Chat and work,EndoSpacesSchemeHandler.LoadProgress,struct,10
+Chat and work,EndoSpacesSchemeHandler.RetryKind,enum,2
+Chat and work,EndoSpacesSchemeTaskContext,class,1
+Chat and work,FirstRunDeckModel,class,13
+Chat and work,FirstRunStatusChip,struct,3
+Chat and work,ForegroundReturnSnapshot,struct,5
+Chat and work,FullViewChatWebLayer,struct,1
+Chat and work,HatchAgentStatus,class,9
+Chat and work,HatchAlphaTakeoverModel,class,9
+Chat and work,HatchAnimatedStatusLine,struct,4
+Chat and work,HatchAvatarSquareClipPlan,struct,4
+Chat and work,HatchAvatarVariant,enum,8
+Chat and work,HatchBugReportAgentLogs,enum,0
+Chat and work,HatchBugReportAgentLogs.Outcome,enum,5
+Chat and work,HatchBugReportAgentLogs.Target,struct,2
+Chat and work,HatchBugReportAgentLogsModel,class,5
+Chat and work,HatchBugReportAgentLogsModel.State,enum,3
+Chat and work,HatchBugReportAgentLogsRow,struct,2
+Chat and work,HatchBugReportModel,class,25
+Chat and work,HatchBugReportModel.ReviewInputs,struct,2
+Chat and work,HatchBugReportModel.ReviewReplacementError,enum,2
+Chat and work,HatchBugReportModel.SubmitState,enum,4
+Chat and work,HatchEmbedActionPolicy.ChatTurnRefusal,enum,11
+Chat and work,HatchEmbedChatWarmupPolicy,struct,3
+Chat and work,HatchEmbedChatWarmupPolicy.Trigger,enum,4
+Chat and work,HatchEmbedPageContentSample.Reply,struct,6
+Chat and work,HatchEmbedPageContentSample.Reply.CodingKeys,enum,6
+Chat and work,HatchEmbedStuckPolicy.UnsentWork,struct,2
+Chat and work,HatchEmbeddedWebViewManager.InitResendContext,struct,8
+Chat and work,HatchEmbeddedWebViewManager.PendingSend,struct,11
+Chat and work,HatchEmbeddedWebViewManager.Reply,struct,2
+Chat and work,HatchEmbeddedWebViewManager.Reply.CodingKeys,enum,2
+Chat and work,HatchHTTPStreamQueue,class,2
+Chat and work,HatchLocalUserSubmissionState,struct,4
+Chat and work,HatchLocalUserSubmissionState.Permit,struct,3
+Chat and work,HatchLocalUserSubmissionState.Scope,struct,2
+Chat and work,HatchModelLock,class,2
+Chat and work,HatchNativeUserSubmission,struct,5
+Chat and work,HatchPerformanceSnapshot.ThreadReading,struct,3
+Chat and work,HatchStatusLine,struct,5
+Chat and work,HatchStreamProcessor,class,45
+Chat and work,HatchStreamProcessor.PendingMessageFinalization,struct,3
+Chat and work,NodeClient.RecipientSendExecution,struct,1
+Chat and work,ParsedContentBlock.SpacerCodingKeys,enum,1
+Chat and work,ParsedContentBlock.ThinkingStatusCodingKeys,enum,1
+Chat and work,ParsedThinkingStatus,struct,0
+Chat and work,ParsedThinkingStatus.CodingKeys,enum,0
+Chat and work,QuickChatAvatar,struct,3
+Chat and work,QuickChatAvatarAnchor,struct,0
+Chat and work,QuickChatAvatarAnchor.AnchorView,class,0
+Chat and work,QuickChatComposer,struct,6
+Chat and work,QuickChatContentView,struct,9
+Chat and work,QuickChatExpandButton,struct,4
+Chat and work,QuickChatExpandedBackground,struct,2
+Chat and work,QuickChatIntroPresentationModifier,struct,2
+Chat and work,QuickChatOutsideTapModifier,struct,1
+Chat and work,QuickChatState,class,11
+Chat and work,QuickChatViewModel,class,26
+Chat and work,ReactionOverlayMode,enum,2
+Chat and work,ReplyContext,struct,5
+Chat and work,RetainedApprovalLedger,class,2
+Chat and work,RetainedApprovalLedger.Entry,struct,2
+Chat and work,RetainedApprovalLedger.Record,struct,3
+Chat and work,SendButton,struct,3
+Chat and work,SpaceBorrow,enum,0
+Chat and work,SpaceBorrow.Active,struct,8
+Chat and work,SpaceBorrow.InPlaceFailures,struct,1
+Chat and work,SpaceBorrow.InPlaceFailures.Key,struct,2
+Chat and work,SpaceBorrow.Outcome,enum,4
+Chat and work,SpaceBorrow.Return,enum,4
+Chat and work,SpaceBorrow.Trigger,enum,1
+Chat and work,SpaceBorrowRecorder,class,2
+Chat and work,SpaceChanges,class,3
+Chat and work,SpacesEvent,struct,1
+Chat and work,StreamBatchInfo,struct,4
+Chat and work,VanillaApprovalDecision,enum,3
+Chat and work,VanillaApprovalScheduler,class,9
+Chat and work,VanillaApprovalScheduler.Entry,class,6
+Chat and work,VanillaApprovalScheduler.Outcome,struct,2
+Chat and work,VanillaApprovalScheduler.Request,struct,8
+Chat and work,VanillaApprovalScheduler.Resolution,enum,3
+Chat and work,VideoAvatarNSView,class,3
+Chat and work,VideoAvatarView,struct,2
+Files and connectors,AttachmentButton,struct,1
+Files and connectors,AttachmentDisplay,struct,6
+Files and connectors,AttachmentDisplay.CodingKeys,enum,6
+Files and connectors,AttachmentError,enum,8
+Files and connectors,AttachmentErrorAlertPresentation,class,3
+Files and connectors,AttachmentFile,struct,9
+Files and connectors,AttachmentFile.UploadState,enum,4
+Files and connectors,AttachmentPreviewStrip,struct,2
+Files and connectors,AttachmentThumbnail,struct,9
+Files and connectors,BackfillNotesAccumulator,class,4
+Files and connectors,BackfillNotesFailure,class,2
+Files and connectors,BackgroundComputerControl.FilePanelAXRoute,struct,4
+Files and connectors,BackgroundComputerControl.FilePanelChoice,struct,2
+Files and connectors,BackgroundComputerControl.FilePanelItemKind,enum,3
+Files and connectors,BackgroundComputerControl.FilePanelSelection,struct,2
+Files and connectors,BackgroundComputerControl.FilePanelSheet,enum,2
+Files and connectors,BackgroundComputerCursorProfile,struct,3
+Files and connectors,BlockedAppsRules.FileSignature,struct,3
+Files and connectors,BlockedFolderStore,enum,0
+Files and connectors,BlockedFolderStore.Snapshot,struct,6
+Files and connectors,BlockedFolderStore.State,class,2
+Files and connectors,BlockedSitesService.FileSignature,struct,3
+Files and connectors,BrowserRuntimeDownloader,class,4
+Files and connectors,BrowserRuntimeDownloader.State,struct,5
+Files and connectors,CalendarBackfillAccumulator,class,3
+Files and connectors,CalendarBackfillAck,struct,11
+Files and connectors,CalendarBackfillAck.CodingKeys,enum,11
+Files and connectors,CalendarBackfillFailure,class,2
+Files and connectors,CalendarDeltaSyncPayload,struct,5
+Files and connectors,CalendarDeltaSyncPayload.CodingKeys,enum,5
+Files and connectors,CalendarDeltaSyncPayload.RemovedEvent,struct,1
+Files and connectors,CalendarDeltaSyncPayload.RemovedEvent.CodingKeys,enum,1
+Files and connectors,CalendarEventPayload,struct,23
+Files and connectors,CalendarEventPayload.CodingKeys,enum,23
+Files and connectors,CalendarSearchMatching,enum,0
+Files and connectors,CalendarSearchMatching.CalendarEntry,struct,5
+Files and connectors,CalendarSearchMatching.Candidate,struct,4
+Files and connectors,CalendarSyncPayload,struct,6
+Files and connectors,CalendarSyncPayload.CodingKeys,enum,6
+Files and connectors,CameraCapture,class,4
+Files and connectors,CameraCapture.CaptureError,enum,6
+Files and connectors,ChromeProfileImport,class,14
+Files and connectors,ChromeProfileImport.Category,enum,4
+Files and connectors,ChromeProfileImport.ChromeExtension,struct,2
+Files and connectors,ChromeProfileImport.Failure,enum,15
+Files and connectors,ChromeProfileImport.Phase,enum,7
+Files and connectors,ChromeProfileImport.Profile,struct,3
+Files and connectors,ChromeProfileImport.Receipt,struct,6
+Files and connectors,ClientToolResultAttachment,struct,2
+Files and connectors,ClientToolResultAttachment.CodingKeys,enum,2
+Files and connectors,ComputerActionEvidenceFile,struct,3
+Files and connectors,ConnectorDataStore,struct,4
+Files and connectors,ConnectorsManager,class,13
+Files and connectors,ContactCreateInput,struct,5
+Files and connectors,ContactDeleteTarget,struct,1
+Files and connectors,ContactLabeledInput,struct,2
+Files and connectors,ContactPayload,struct,10
+Files and connectors,ContactPayload.CodingKeys,enum,10
+Files and connectors,ContactPhoneNumberNormalizer,class,3
+Files and connectors,ContactUpdateInput,struct,7
+Files and connectors,ContactValueEdit,enum,2
+Files and connectors,ContactWriteOutcome,struct,2
+Files and connectors,ContactsBackfillAck,struct,6
+Files and connectors,ContactsBackfillAck.CodingKeys,enum,6
+Files and connectors,ContactsReader.ContactsSnapshot,class,5
+Files and connectors,ContactsSearchMatcher,enum,0
+Files and connectors,ContactsSearchMatcher.ScoredContact,struct,2
+Files and connectors,ContactsSyncPayload,struct,3
+Files and connectors,ContactsSyncPayload.CodingKeys,enum,3
+Files and connectors,ContactsTextRelevance,enum,0
+Files and connectors,ContactsTextRelevance.WeightedField,struct,3
+Files and connectors,ContactsWriteError,enum,14
+Files and connectors,DeltaMessageDoneEvent,struct,12
+Files and connectors,DeltaMessageStartEvent,struct,5
+Files and connectors,DescriptorBoundFile,enum,0
+Files and connectors,DescriptorBoundFile.Consent,enum,2
+Files and connectors,DescriptorBoundFile.Failure,enum,9
+Files and connectors,DescriptorBoundFile.TargetChange,struct,2
+Files and connectors,DescriptorBoundFile.TargetChange.Kind,enum,4
+Files and connectors,DeviceRecipientAppleScript.MessagesService,enum,2
+Files and connectors,DownloadedUpdatePromptPolicy,struct,2
+Files and connectors,EmailBackfillAccumulator,class,4
+Files and connectors,EmailBackfillAck,struct,11
+Files and connectors,EmailBackfillAck.CodingKeys,enum,11
+Files and connectors,EmailBackfillFailure,class,2
+Files and connectors,EmailBulkDeleteJobManager,class,3
+Files and connectors,EmailBulkDeleteJobManager.ItemOutcome,enum,4
+Files and connectors,EmailBulkDeleteJobManager.ItemResult,struct,3
+Files and connectors,EmailBulkDeleteJobManager.Job,struct,9
+Files and connectors,EmailBulkDeleteJobManager.Phase,enum,4
+Files and connectors,EmailBulkDeleteJobManager.Snapshot,struct,6
+Files and connectors,EmailBulkDeleteJobManager.StartResult,enum,2
+Files and connectors,EmailItem,struct,18
+Files and connectors,EmailItem.CodingKeys,enum,18
+Files and connectors,EmailSnapshotPayload,struct,4
+Files and connectors,EmailSnapshotPayload.CodingKeys,enum,4
+Files and connectors,EndoBluetoothProfileGate,class,7
+Files and connectors,EndoBluetoothProfileGate.Registration,struct,3
+Files and connectors,EndoCalendarSyncSource,class,11
+Files and connectors,EndoContactsSyncSource,class,10
+Files and connectors,EndoEmailSyncSource,class,11
+Files and connectors,EndoIMessageSyncSource,class,13
+Files and connectors,EndoNotesSyncSource,class,11
+Files and connectors,EndoRemindersSyncSource,class,11
+Files and connectors,FetchedFileContent,struct,2
+Files and connectors,FileContentDownloads,struct,2
+Files and connectors,FileContentLoader,class,6
+Files and connectors,FileContentLoaderError,enum,2
+Files and connectors,FileDragOverlay,class,0
+Files and connectors,FileEntry,struct,7
+Files and connectors,FileHTMLLinkConfirmation,class,4
+Files and connectors,FileHTMLNavigationPolicy,enum,0
+Files and connectors,FileHTMLNavigationPolicy.ConfirmationAnswer,enum,3
+Files and connectors,FileHTMLNavigationPolicy.ConfirmationThrottle,struct,2
+Files and connectors,FileHTMLNavigationPolicy.Decision,enum,4
+Files and connectors,FileHTMLViewer,struct,2
+Files and connectors,FileImageBackdrop,struct,2
+Files and connectors,FileImageViewer,struct,3
+Files and connectors,FilePDFLinkHandler,class,2
+Files and connectors,FilePDFView,class,1
+Files and connectors,FilePDFViewer,struct,1
+Files and connectors,FilePanelKeys,class,2
+Files and connectors,FilePanelPath,struct,3
+Files and connectors,FilePanelPath.Entry,struct,2
+Files and connectors,FileSystemAppAccessMode,enum,3
+Files and connectors,FileTextEditorView,struct,7
+Files and connectors,FileTextViewer,struct,2
+Files and connectors,FileVideoPlayerView,struct,1
+Files and connectors,FileVideoViewer,struct,1
+Files and connectors,FileViewer,struct,4
+Files and connectors,FileViewerSource,enum,2
+Files and connectors,FileViewerState,class,13
+Files and connectors,FileViewerTitleSetter,struct,1
+Files and connectors,FileViewerWindowCloseHandler,struct,1
+Files and connectors,FileViewerWindowCloseHandler.Coordinator,class,1
+Files and connectors,FileViewerWindowCloseHandler.WindowTrackingView,class,1
+Files and connectors,FilesListTarget,enum,4
+Files and connectors,FilesListTargetResolver,enum,0
+Files and connectors,FilesListTargetResolver.FileLookup,enum,3
+Files and connectors,FilesystemPermissionRefusal,enum,6
+Files and connectors,FirstRunWindowAttachment,struct,0
+Files and connectors,FirstRunWindowAttachment.AttachmentView,class,0
+Files and connectors,FocusGuard.FilePanelWatch,struct,7
+Files and connectors,FocusGuard.FilePanelWatch.Sighting,struct,3
+Files and connectors,HatchBugAttachment,enum,2
+Files and connectors,HatchBugReportAgentLogs.File,struct,3
+Files and connectors,HatchDataExportFile,class,5
+Files and connectors,HatchEmailRequest,struct,6
+Files and connectors,HatchEmailRequest.Operation,enum,5
+Files and connectors,HatchEmbedActionPolicy.ConnectorAccess,struct,6
+Files and connectors,HatchEmbedLocalConnectors,enum,0
+Files and connectors,HatchEmbedLocalConnectors.FileAccessEnvironment,struct,12
+Files and connectors,HatchEmbedLocalConnectors.FileAccessLedger,class,2
+Files and connectors,HatchEmbedMediaCapturePolicy.Capture,enum,4
+Files and connectors,HatchEmbeddedWebViewManager.AttachmentEncoder,class,1
+Files and connectors,HatchEmbeddedWebViewManager.ChatAttachmentPayload,struct,4
+Files and connectors,HatchEmbeddedWebViewManager.ChatAttachmentSource,struct,5
+Files and connectors,HatchEmbeddedWebViewManager.ConnectorRestartContext,struct,8
+Files and connectors,HatchEmbeddedWebViewManager.ConnectorRestartContext.CodingKeys,enum,8
+Files and connectors,HatchFileClient,class,10
+Files and connectors,HatchFileClientError,enum,6
+Files and connectors,HatchFrameDownload,struct,6
+Files and connectors,HatchFullWindowConfigurator.AttachmentView,class,0
+Files and connectors,HatchGeolocationBridge,class,8
+Files and connectors,HatchGeolocationBridge.CachedPosition,struct,2
+Files and connectors,HatchGeolocationOrigin,struct,2
+Files and connectors,HatchGeolocationRequest,class,16
+Files and connectors,HatchQuarantinedFile.MarkFailed,struct,2
+Files and connectors,HatchRuploadBridge,class,5
+Files and connectors,IMessageBackfillAck,struct,11
+Files and connectors,IMessageBackfillAck.CodingKeys,enum,11
+Files and connectors,IMessageContactDirectory,class,7
+Files and connectors,IMessageDBSchema.ProbeError,struct,3
+Files and connectors,IMessageHandleMatching,enum,0
+Files and connectors,IMessageHandleMatching.ContactName,struct,3
+Files and connectors,IMessageHandleMatching.HandleKey,enum,2
+Files and connectors,IMessageHandleMatching.Index,struct,3
+Files and connectors,IMessageItem,struct,23
+Files and connectors,IMessageItem.Attachment,struct,8
+Files and connectors,IMessageItem.Attachment.CodingKeys,enum,8
+Files and connectors,IMessageItem.CodingKeys,enum,23
+Files and connectors,IMessageItem.Reaction,struct,7
+Files and connectors,IMessageItem.Reaction.CodingKeys,enum,7
+Files and connectors,IMessageItem.ReplyContext,struct,3
+Files and connectors,IMessageItem.ReplyContext.CodingKeys,enum,3
+Files and connectors,IMessageReader,enum,0
+Files and connectors,IMessageReader.AttachmentContent,struct,3
+Files and connectors,IMessageReader.AttachmentReadError,enum,7
+Files and connectors,IMessageReader.BaseRow,struct,18
+Files and connectors,IMessageReader.ChatTarget,struct,7
+Files and connectors,IMessageReader.ChatTarget.CodingKeys,enum,7
+Files and connectors,IMessageReader.Conversation,struct,8
+Files and connectors,IMessageReader.MessageContext,struct,3
+Files and connectors,IMessageReader.MessageRow,struct,22
+Files and connectors,IMessageReader.MessageRow.Attachment,struct,10
+Files and connectors,IMessageReader.MessageRow.Reaction,struct,7
+Files and connectors,IMessageReader.MessageRow.ReplyContext,struct,3
+Files and connectors,IMessageReader.MessageRow.SendStatus,struct,5
+Files and connectors,IMessageReader.NotDownloadedCause,enum,3
+Files and connectors,IMessageReader.OutgoingChat,enum,2
+Files and connectors,IMessageReader.OutgoingMatch,enum,3
+Files and connectors,IMessageReader.PageCursor,struct,4
+Files and connectors,IMessageReader.PageCursor.CodingKeys,enum,4
+Files and connectors,IMessageReader.PageCursor.Kind,enum,2
+Files and connectors,IMessageReader.ReactionKey,struct,3
+Files and connectors,IMessageReader.ReadError,enum,5
+Files and connectors,IMessageReader.SQLBind,enum,2
+Files and connectors,IMessageReader.SearchCriteria,struct,14
+Files and connectors,IMessageReader.SearchCriteria.ChatKind,enum,3
+Files and connectors,IMessageReader.SearchCriteria.Direction,enum,3
+Files and connectors,IMessageReader.SearchResult,struct,3
+Files and connectors,IMessageReader.Selector,enum,5
+Files and connectors,IMessageReader.SendReceipt,struct,3
+Files and connectors,IMessageReader.SendState,enum,5
+Files and connectors,IMessageReader.ThreadCriteria,struct,4
+Files and connectors,IMessageReader.ThreadResult,struct,2
+Files and connectors,IMessageSendConfirmationPayload,struct,7
+Files and connectors,IMessageSendConfirmationPayload.CodingKeys,enum,7
+Files and connectors,IMessageSnapshotPayload,struct,4
+Files and connectors,IMessageSnapshotPayload.CodingKeys,enum,4
+Files and connectors,ImageAttachment,struct,5
+Files and connectors,ImageAttachment.CodingKeys,enum,5
+Files and connectors,LibraryPDFKitView,struct,1
+Files and connectors,LocalConnector,enum,8
+Files and connectors,LocalConnectorAccess,enum,2
+Files and connectors,LocalConnectorConsentCoordinator,class,12
+Files and connectors,LocalConnectorConsentResult,enum,6
+Files and connectors,LocalConnectorHITLMode,enum,3
+Files and connectors,LocalConnectorPermissionDefault,enum,2
+Files and connectors,LocalConnectorPermissionDefaults,class,1
+Files and connectors,LocalConnectorPermissionDefaults.Resolution,enum,3
+Files and connectors,LocalConnectorPermissionDefaults.Snapshot,struct,4
+Files and connectors,LocalConnectorSettings,class,0
+Files and connectors,MailAppleScript,enum,0
+Files and connectors,MailAppleScript.BuildError,enum,17
+Files and connectors,MailAppleScript.BulkDeleteTarget,struct,3
+Files and connectors,MailAppleScript.Recipients,struct,2
+Files and connectors,MailDBSchema,struct,8
+Files and connectors,MailReader,enum,0
+Files and connectors,MailReader.Attachment,struct,2
+Files and connectors,MailReader.AttachmentContent,struct,3
+Files and connectors,MailReader.AttachmentReadError,enum,8
+Files and connectors,MailReader.BaseRow,struct,15
+Files and connectors,MailReader.DiagnosisBudget,class,2
+Files and connectors,MailReader.MessageRow,struct,19
+Files and connectors,MailReader.ReadError,enum,5
+Files and connectors,MailReader.RecipientBucket,struct,2
+Files and connectors,MailReader.RowLookup,enum,2
+Files and connectors,MailReader.RowMiss,enum,5
+Files and connectors,MailSendAttachments,class,5
+Files and connectors,MailSender,enum,0
+Files and connectors,MailSender.Claim,enum,3
+Files and connectors,MailSender.Holder,struct,2
+Files and connectors,MailSender.SendError,enum,7
+Files and connectors,MailSender.Settlement,class,1
+Files and connectors,MediaLibrarySync,class,7
+Files and connectors,MediaLibrarySync.PendingAsset,struct,2
+Files and connectors,MediaSyncSettings,class,1
+Files and connectors,MessagesAppleScript.BuildError,enum,4
+Files and connectors,MessagesDBWatcher,class,10
+Files and connectors,MessagesSender,enum,0
+Files and connectors,MessagesSender.Claim,enum,3
+Files and connectors,MessagesSender.SendError,enum,7
+Files and connectors,NodeCalendarBatch.Failure,enum,1
+Files and connectors,NodeClient.CalendarWriteOptions,struct,4
+Files and connectors,NodeClient.ExistingFile,enum,2
+Files and connectors,NodeClient.FileInspectAdmission,enum,2
+Files and connectors,NodeClient.FilesCopyOutcome,enum,3
+Files and connectors,NodeClient.FilesCopyScan,enum,2
+Files and connectors,NodeClient.FilesSearchMatch,struct,6
+Files and connectors,NodeClient.FilesSearchOutcome,struct,8
+Files and connectors,NodeClient.IMessageAddressedSend,struct,3
+Files and connectors,NodeClient.LocationSpecOutcome,enum,3
+Files and connectors,NodeClient.NotesApprovedMutation,struct,9
+Files and connectors,NodeClient.NotesMutationPreparation,enum,2
+Files and connectors,NodeLocationProvider,class,14
+Files and connectors,NodeLocationProvider.Acquisition,struct,5
+Files and connectors,NodeLocationReply,enum,0
+Files and connectors,NodeLocationReply.Place,struct,5
+Files and connectors,NotesAppleScript,enum,0
+Files and connectors,NotesAppleScript.Request,struct,2
+Files and connectors,NotesBackfillAck,struct,11
+Files and connectors,NotesBackfillAck.CodingKeys,enum,11
+Files and connectors,NotesItem,struct,9
+Files and connectors,NotesItem.CodingKeys,enum,9
+Files and connectors,NotesReader,enum,0
+Files and connectors,NotesReader.FolderRow,struct,4
+Files and connectors,NotesReader.NotePage,struct,2
+Files and connectors,NotesReader.NoteRow,struct,12
+Files and connectors,NotesReader.ReadError,enum,5
+Files and connectors,NotesReader.Selector,enum,6
+Files and connectors,NotesSnapshotPayload,struct,4
+Files and connectors,NotesSnapshotPayload.CodingKeys,enum,4
+Files and connectors,NotesWriter,enum,0
+Files and connectors,NotesWriter.MutationResult,struct,4
+Files and connectors,NotesWriter.WriteError,enum,14
+Files and connectors,OpenAppFile,enum,0
+Files and connectors,OpenAppFile.DeclaredType,struct,2
+Files and connectors,PDFThumbnailProvider,class,1
+Files and connectors,QuickChatMessagesArea,struct,6
+Files and connectors,ReminderListMatching,enum,0
+Files and connectors,ReminderListMatching.Entry,struct,2
+Files and connectors,ReminderLocationPayload,struct,5
+Files and connectors,ReminderLocationPayload.CodingKeys,enum,5
+Files and connectors,ReminderPayload,struct,15
+Files and connectors,ReminderPayload.CodingKeys,enum,15
+Files and connectors,ReminderReader.FetchError,enum,1
+Files and connectors,ReminderWriter.FetchError,enum,1
+Files and connectors,RemindersBackfillAccumulator,class,3
+Files and connectors,RemindersBackfillAck,struct,12
+Files and connectors,RemindersBackfillAck.CodingKeys,enum,12
+Files and connectors,RemindersBackfillFailure,class,2
+Files and connectors,RemindersSyncPayload,struct,5
+Files and connectors,RemindersSyncPayload.CodingKeys,enum,5
+Files and connectors,SandboxDownloadSemaphore,class,4
+Files and connectors,SaveFile,enum,0
+Files and connectors,SaveFile.FolderAccess,enum,3
+Files and connectors,SaveFile.Kind,enum,6
+Files and connectors,SaveFile.Landing,enum,2
+Files and connectors,SaveFile.NotKept,struct,3
+Files and connectors,SaveFile.NotKept.Fate,enum,2
+Files and connectors,SaveFile.Resolution,enum,2
+Files and connectors,SaveFile.Target,struct,3
+Files and connectors,SaveFile.Verdict,enum,4
+Files and connectors,SaveFile.Walk,struct,3
+Files and connectors,SoMAnnotator.FilePanel,struct,5
+Files and connectors,UpdateDownloadRetryPolicy,struct,1
+Files and connectors,UpdaterManager.DownloadAttempt,struct,5
+Files and connectors,UploadAdmission,struct,3
+Files and connectors,WhatsAppInstallState,class,3
+Files and connectors,WhatsAppReader,enum,0
+Files and connectors,WhatsAppReader.Chat,struct,4
+Files and connectors,WhatsAppReader.Cursor,struct,2
+Files and connectors,WhatsAppReader.Cursor.CodingKeys,enum,2
+Files and connectors,WhatsAppReader.Identifier,enum,3
+Files and connectors,WhatsAppReader.Message,struct,7
+Files and connectors,WhatsAppReader.PendingDeletion,struct,2
+Files and connectors,WhatsAppReader.QueryBudget,class,2
+Files and connectors,WhatsAppReader.ReadError,enum,10
+Files and connectors,WhatsAppReader.SearchCriteria,struct,6
+Files and connectors,WhatsAppReader.SearchResult,struct,2
+Onboarding and support,ClientRuntimeStateReporter,class,7
+Onboarding and support,ConfigRefreshCadence,struct,2
+Onboarding and support,DebugConsoleView,struct,7
+Onboarding and support,DebugDiskWriter,class,15
+Onboarding and support,DebugEntriesListView,struct,10
+Onboarding and support,DebugEntry,class,5
+Onboarding and support,DebugEntry.DebugEntryType,enum,4
+Onboarding and support,DebugEntryRow,struct,3
+Onboarding and support,DebugLogMessage,struct,1
+Onboarding and support,DebugLogMessage.Segment,enum,2
+Onboarding and support,DebugLogMessage.StringInterpolation,struct,1
+Onboarding and support,DebugLogRedaction,enum,0
+Onboarding and support,DebugLogRedaction.Replacement,enum,2
+Onboarding and support,DebugLogRedaction.Rule,struct,3
+Onboarding and support,DebugLogTier,enum,3
+Onboarding and support,DebugLogger,class,17
+Onboarding and support,DebugNavItem,enum,4
+Onboarding and support,DebugSource,enum,2
+Onboarding and support,DebugSourceFilter,enum,2
+Onboarding and support,DebugTypeFilter,enum,4
+Onboarding and support,DiagnosticJournal,class,14
+Onboarding and support,DiagnosticJournalBuffer,struct,3
+Onboarding and support,DiagnosticJournalIntake,class,2
+Onboarding and support,DiagnosticJournalIntake.State,struct,5
+Onboarding and support,DiagnosticJournalKey,enum,0
+Onboarding and support,DiagnosticJournalKey.Loaded,struct,2
+Onboarding and support,DiagnosticJournalStore,struct,5
+Onboarding and support,EndoMobileConfigClient,class,11
+Onboarding and support,EndoMobileConfigClient.RuntimeSpec,enum,3
+Onboarding and support,EndoMobileConfigClient.RuntimeState,struct,5
+Onboarding and support,EndoNodeConfigAdapter,struct,0
+Onboarding and support,EndoNodeOperationsLogger,enum,0
+Onboarding and support,EndoNodeOperationsLogger.Invocation,class,6
+Onboarding and support,EndoNodeOperationsLogger.Outcome,struct,3
+Onboarding and support,EndoTelemetryForwarder,class,1
+Onboarding and support,EndoTelemetryQueue,class,6
+Onboarding and support,EndoTelemetryQueue.PendingBatch,struct,3
+Onboarding and support,EndoTelemetryRelayRejection,enum,4
+Onboarding and support,EndoTelemetryRelayRequest,struct,3
+Onboarding and support,EndoTransportTelemetry,class,2
+Onboarding and support,FirstRunAction,enum,4
+Onboarding and support,FirstRunCapability,enum,6
+Onboarding and support,FirstRunFeature,enum,1
+Onboarding and support,FirstRunFeatureState,class,5
+Onboarding and support,FirstRunFlowView,struct,21
+Onboarding and support,FirstRunGrantState,enum,6
+Onboarding and support,HatchAppleDiagnosticsReporter,class,2
+Onboarding and support,HatchBugReportReviewList,struct,2
+Onboarding and support,HatchBugReportSubmitter.MultipartBody,enum,2
+Onboarding and support,HatchBugReportSubmitter.SubmitError,enum,6
+Onboarding and support,HatchBugReportSubmitter.SubmitResult,struct,2
+Onboarding and support,HatchBugReportView,struct,4
+Onboarding and support,HatchEmbedActionPolicy.TelemetryRefusal,enum,4
+Onboarding and support,HatchEmbedMetaConfig,enum,0
+Onboarding and support,HatchEmbedMetaConfig.Document,struct,1
+Onboarding and support,HatchEmbedMetaConfig.Document.CodingKeys,enum,1
+Onboarding and support,HatchEmbedMetaConfig.InvalidUTF8Error,struct,0
+Onboarding and support,HatchEmbedMetaConfig.Mapping,struct,3
+Onboarding and support,HatchEmbedMetaConfig.Mapping.CodingKeys,enum,3
+Onboarding and support,HatchEmbedMetaConfig.Page,struct,3
+Onboarding and support,HatchEmbedMetaConfig.Registry,struct,2
+Onboarding and support,HatchEmbedMetaConfig.ValueType,enum,3
+Onboarding and support,HatchGlassConfig,struct,22
+Onboarding and support,HatchOnboardingEventLogger,enum,0
+Onboarding and support,HatchOnboardingEventLogger.PendingEvent,struct,4
+Onboarding and support,HatchSupportTicketClient,class,1
+Onboarding and support,HatchSupportTicketClient.SupportError,enum,5
+Onboarding and support,HatchWebContentTerminationDiagnostics,struct,14
+Onboarding and support,HatchWebContentTerminationDiagnostics.CrashReport,struct,4
+Onboarding and support,MetaConfigExposureLog,class,6
+Onboarding and support,MetaConfigExposureLog.State,struct,4
+Onboarding and support,MetaConfigRuntimeTelemetry,struct,6
+Onboarding and support,MetaConfigRuntimeTelemetry.Pending,struct,4
+Onboarding and support,MetaConfigRuntimeTelemetry.Unit,enum,2
+Onboarding and support,MobileConfigDebugView,struct,2
+Onboarding and support,MobileConfigError,enum,3
+Onboarding and support,MobileConfigSnapshot,struct,4
+Onboarding and support,MobileConfigValue,struct,6
+Onboarding and support,MobileConfigValue.CodingKeys,enum,6
+Onboarding and support,OCRCrashBreaker.State,struct,3
+Onboarding and support,OnboardingMenuTarget,class,1
+Onboarding and support,ParsedContentBlock.UnsupportedCodingKeys,enum,1
+Onboarding and support,PreviousExitDiagnostics,enum,0
+Onboarding and support,PreviousExitDiagnostics.Context,enum,18
+Onboarding and support,PreviousExitDiagnostics.Record,struct,10
+Onboarding and support,RequestNetworkMetrics,class,2
+Onboarding and support,SharedFirstRunProbes,class,1
+Onboarding and support,SharedMobileConfigClient,class,18
+Onboarding and support,SoMCatalog,struct,0
+Onboarding and support,SoMCatalog.RawElement,struct,11
+Onboarding and support,SoMCatalog.RawText,struct,3
+Onboarding and support,UnsupportedContent,struct,3
+Onboarding and support,UnsupportedContent.CodingKeys,enum,3
+Other,AXActions.Resolution,enum,2
+Other,AXObservationBudget,class,6
+Other,AXPressEffect,enum,4
+Other,AXPressEffect.AttributeRead,enum,4
+Other,AXPressEffect.Snapshot,struct,7
+Other,AXTreeWalkBudget,class,1
+Other,AXValueTyping.Outcome,enum,3
+Other,AbraExchangeRefusal,enum,6
+Other,AbraProvisioningLink,struct,1
+Other,AccessibilityAnswer,enum,0
+Other,AccessibilityAnswer.Row,struct,3
+Other,AccessibilityAnswer.Unavailable,struct,3
+Other,AccessibilityGrantTracker,struct,1
+Other,AccessibilityGuidanceHold,struct,2
+Other,AccessibilityTextInserter,class,2
+Other,AccessibilityTextInserter.Failure,enum,6
+Other,ActuationConsentKey.Consent,struct,4
+Other,AddressPayload,struct,6
+Other,AddressPayload.CodingKeys,enum,6
+Other,AlphaTakeoverPolicy,enum,0
+Other,AlphaTakeoverPolicy.Eligibility,struct,10
+Other,AlphaTakeoverPolicy.PrimaryAction,enum,3
+Other,AmbientHintModifier,struct,6
+Other,AmbientInteractionModifier,struct,1
+Other,AmbientPanelView,struct,6
+Other,AmbientPillView,struct,16
+Other,AnyCodable,struct,1
+Other,AppDelegate,class,98
+Other,AppDelegate.ProductionAvailabilityRefreshResult,enum,4
+Other,AppLiveness,enum,0
+Other,AppLiveness.AppProcess,struct,2
+Other,AppLiveness.NotResponding,struct,7
+Other,AppLiveness.Probe,enum,2
+Other,AppLiveness.Record,struct,2
+Other,AppLiveness.Tracker,class,2
+Other,AppMenuCommands,struct,2
+Other,AppNameMatch,enum,0
+Other,AppNameMatch.Names,struct,5
+Other,AppRestartCoordinator.RestartState,class,1
+Other,AppRestartReason,enum,2
+Other,AppTermination,enum,0
+Other,AppTermination.Source,enum,6
+Other,AppcastLatestBuild,enum,0
+Other,AppcastLatestBuild.Entry,struct,9
+Other,AppcastLatestBuild.ParserDelegate,class,4
+Other,ApplicationRecheckBackoff,struct,3
+Other,AsyncSemaphore,class,4
+Other,BackfillAccumulator,class,4
+Other,BackfillFailure,class,2
+Other,BackgroundSnapshotPreviewView,struct,1
+Other,BlenderTextEntry,enum,0
+Other,BlenderTextEntry.State,enum,4
+Other,BlockingErrorIcon,struct,1
+Other,BotFeedbackKind,enum,9
+Other,ChangeBroadcast,class,1
+Other,ClickThroughHostingView,class,3
+Other,ClickThroughHostingView.MouseHitKey,struct,6
+Other,ClientAppVisibility,enum,3
+Other,ClientRuntimeStateSync,class,5
+Other,ClientToolResult,struct,3
+Other,ClientToolResult.CodingKeys,enum,3
+Other,CommandPolicy,enum,3
+Other,CopyDetour,struct,5
+Other,CopyDetour.App,struct,2
+Other,CopyDetour.Detour,struct,3
+Other,CopyDetour.Step,enum,4
+Other,CursorPanel,class,0
+Other,CursorView,class,11
+Other,DeltaEvent,enum,9
+Other,DeltaPlaceholderEvent,struct,9
+Other,DeltaPresentationEvent,struct,8
+Other,DeltaTextAppendEvent,struct,7
+Other,DeltaToolDoneEvent,struct,11
+Other,DeltaToolStartEvent,struct,10
+Other,DirectFetch,enum,0
+Other,DirectFetch.Address,enum,2
+Other,DirectFetch.FetchDelegate,class,9
+Other,DirectFetch.Outcome,enum,6
+Other,DownArrow,struct,0
+Other,ElementViewport,enum,0
+Other,ElementViewport.Outcome,enum,2
+Other,ElementViewport.Refusal,struct,2
+Other,EndoApp,struct,6
+Other,EndoBackfillResumeStore,struct,1
+Other,EndoBaselineStore,struct,1
+Other,EndoMenuItem,struct,6
+Other,EndoMenuItem.Kind,enum,4
+Other,EndoMosaicByteFetcher,class,0
+Other,EndoNodeAllowAllHITLGating,struct,0
+Other,EndoNodeCommandHandlerAdapter,struct,2
+Other,EndoNodeDataSyncCoordinator,class,23
+Other,EndoSyncCursorStore,struct,1
+Other,EndoSyncCursorStore.ForwardBatchCheckpoint,struct,3
+Other,EndoSyncCursorStore.ForwardBatchCheckpoint.CodingKeys,enum,3
+Other,EnvironmentDescriber,class,3
+Other,ExpandingTextEditor,struct,13
+Other,ExpiringObservationMonitor,class,15
+Other,FSEvent,struct,1
+Other,FirstMouseHostingView,class,0
+Other,FirstOutcome,class,1
+Other,FocusAwareTextView,class,0
+Other,FocusFollow,enum,0
+Other,FocusFollow.Baseline,struct,5
+Other,FocusFollow.Focused,struct,7
+Other,FocusFollow.Followed,struct,6
+Other,FocusFollow.Novelty,enum,2
+Other,FocusFollow.Press,struct,4
+Other,FocusGuard,class,40
+Other,FocusGuardRequestTargetScope,struct,6
+Other,FocusNotTaken,struct,2
+Other,ForegroundBorrow,enum,0
+Other,ForegroundBorrow.Outcome,enum,3
+Other,FrameHandoffConfirmation,class,4
+Other,FrameOnlyKeyGuidance,enum,0
+Other,FrameOnlyKeyGuidance.LastKey,struct,2
+Other,FrameOnlyKeyGuidance.SentKey,struct,3
+Other,FrameOnlyWalk,enum,0
+Other,FrameOnlyWalk.Entry,struct,8
+Other,FrameOnlyWalk.Key,struct,7
+Other,FrameOnlyWalk.Use,enum,3
+Other,FrameReadFailure,enum,4
+Other,FrontOrderBudget,class,7
+Other,FullAppToastLayer,struct,0
+Other,FullContentView,struct,7
+Other,FullViewResizeOverlay,class,6
+Other,HTMLThumbnailProvider,class,3
+Other,HTMLThumbnailRenderer,class,5
+Other,HatchAcceptLanguage,enum,0
+Other,HatchAcceptLanguage.Values,struct,2
+Other,HatchAcceptLanguageCache,class,5
+Other,HatchAcceptLanguageCache.State,struct,3
+Other,HatchAcceptLanguageProvider,class,1
+Other,HatchAdmissionState,enum,4
+Other,HatchAlphaTakeoverView,struct,3
+Other,HatchButton,struct,23
+Other,HatchButtonElevationModifier,struct,2
+Other,HatchButtonGlassModifier,struct,3
+Other,HatchButtonShape,enum,2
+Other,HatchButtonStyle,enum,6
+Other,HatchButtonSurface,enum,2
+Other,HatchCheckpointPollStep,enum,4
+Other,HatchCheckpointRead,struct,2
+Other,HatchCheckpointSnapshot,struct,3
+Other,HatchCheckpointState,enum,3
+Other,HatchClient,class,93
+Other,HatchClient.ConnectAttemptRecord,struct,7
+Other,HatchClient.ConnectEpisode,struct,19
+Other,HatchClient.ConnectEpisodeSlot,struct,3
+Other,HatchClient.PendingRequest,struct,8
+Other,HatchClientError,enum,7
+Other,HatchDataExportBridge,class,6
+Other,HatchElevation,struct,1
+Other,HatchElevation.Shadow,struct,4
+Other,HatchElevationKey,enum,4
+Other,HatchElevationModifier,struct,7
+Other,HatchEmbedActionPolicy,enum,0
+Other,HatchEmbedActionPolicy.Once,class,1
+Other,HatchEmbedAssetIntegrity.ValidationError,struct,1
+Other,HatchEmbedBlankPage,class,2
+Other,HatchEmbedBundleIntegrity.ValidationError,struct,1
+Other,HatchEmbedContentRestartPolicy,struct,2
+Other,HatchEmbedFrameHandoff,enum,2
+Other,HatchEmbedFrameHandoffConfirmations,struct,3
+Other,HatchEmbedFramePopupLifecycle,struct,4
+Other,HatchEmbedHostContainerView,class,2
+Other,HatchEmbedMacWebString,struct,5
+Other,HatchEmbedMicConfirmation,struct,2
+Other,HatchEmbedMicConfirmation.Response,enum,3
+Other,HatchEmbedNetworkProbe,class,4
+Other,HatchEmbedNetworkProbe.ArmReading,struct,3
+Other,HatchEmbedNetworkProbe.Results,struct,4
+Other,HatchEmbedPageContentSample,struct,1
+Other,HatchEmbedProbeSocket,class,2
+Other,HatchEmbedProbeSocket.State,struct,5
+Other,HatchEmbedProbeWebView,class,4
+Other,HatchEmbedStuckPolicy,enum,0
+Other,HatchEmbedStuckPolicy.Arm,enum,3
+Other,HatchEmbedStuckPolicy.CookieReadBack,struct,6
+Other,HatchEmbedStuckPolicy.PageRead,enum,2
+Other,HatchEmbedStuckPolicy.Reading,enum,9
+Other,HatchEmbedStuckPolicy.SwapInputs,struct,15
+Other,HatchEmbedSurface,enum,2
+Other,HatchEmbeddedWebMessageList,struct,5
+Other,HatchEmbeddedWebMessageListRepresentable,struct,5
+Other,HatchEmbeddedWebViewManager,class,148
+Other,HatchEmbeddedWebViewManager.InitTrigger,enum,2
+Other,HatchFramePopupInterceptor,class,6
+Other,HatchGlass,struct,3
+Other,HatchGlassFrost,enum,3
+Other,HatchGlassMaterialScheme,enum,3
+Other,HatchGlassModifier,struct,9
+Other,HatchGlassTint,enum,5
+Other,HatchGlassVibrancy,enum,3
+Other,HatchHTTPBufferedResponse,class,3
+Other,HatchHTTPBufferedResponse.Settlement,struct,2
+Other,HatchHTTPBufferedResponse.State,struct,4
+Other,HatchHTTPResponseBudget,struct,1
+Other,HatchHTTPResponsePart,enum,2
+Other,HatchHTTPTransportCancellation,class,1
+Other,HatchHTTPTransportCancellation.State,struct,2
+Other,HatchHTTPTransportSink,struct,3
+Other,HatchHandshakeDropStreak,struct,1
+Other,HatchIconButton,struct,12
+Other,HatchIconButtonInteractionStyle,struct,4
+Other,HatchIconButtonStyle,enum,4
+Other,HatchIconTileTargetCornerRadiusKey,struct,0
+Other,HatchImageDiskCache,class,3
+Other,HatchImageError,enum,1
+Other,HatchImageLoader,class,4
+Other,HatchImageMemoryCache,class,2
+Other,HatchImageProviderRequest,struct,3
+Other,HatchImageRequest,struct,3
+Other,HatchLateResponse,struct,3
+Other,HatchListCell,struct,28
+Other,HatchListCellDefaultDividerTrailingInsetKey,struct,0
+Other,HatchListCellDefaultSizeKey,struct,0
+Other,HatchListCellDividerLeadingInsetTraitKey,struct,0
+Other,HatchListCellDividerTrailingInsetTraitKey,struct,0
+Other,HatchListCellHoverBackgroundStyleKey,struct,0
+Other,HatchListCellIsHoveredTraitKey,struct,0
+Other,HatchListCellIsListCellTraitKey,struct,0
+Other,HatchListCellSize,enum,5
+Other,HatchListSection,struct,15
+Other,HatchListSectionCornerRadiusKey,struct,0
+Other,HatchListSectionHasDividersKey,struct,0
+Other,HatchListSectionItemCountKey,struct,0
+Other,HatchListSectionItemLimitKey,struct,0
+Other,HatchListSectionRows,struct,6
+Other,HatchListSectionStyle,enum,2
+Other,HatchNameStepView,struct,3
+Other,HatchNativeDial,enum,3
+Other,HatchNativeToastCenter,class,3
+Other,HatchNativeToastCenter.Toast,struct,3
+Other,HatchNativeToastOverlay,struct,5
+Other,HatchNativeTransportGate,class,1
+Other,HatchPerformanceSampler,class,4
+Other,HatchPerformanceSampler.Sample,struct,4
+Other,HatchPerformanceSnapshot,enum,0
+Other,HatchPresentation,struct,8
+Other,HatchPresentationStateStore,class,1
+Other,HatchRequestTiming,class,2
+Other,HatchRequestTiming.Marks,struct,5
+Other,HatchResetCoordinator,class,1
+Other,HatchResetOutcome,enum,4
+Other,HatchResetRefusal,enum,2
+Other,HatchResetReplaceKey,struct,6
+Other,HatchResetReplaceKey.CodingKeys,enum,6
+Other,HatchResetReplaceStep,enum,4
+Other,HatchSectionHeader,struct,6
+Other,HatchSectionHeaderVariant,enum,2
+Other,HatchSelect,struct,10
+Other,HatchSelect.Coordinator,class,3
+Other,HatchSelectButton,class,5
+Other,HatchSelectSize,enum,2
+Other,HatchSemanticColor,struct,49
+Other,HatchSemanticColorKey,struct,0
+Other,HatchSemanticColorProvider,struct,1
+Other,HatchSurface,class,62
+Other,HatchSurfaceContainer,class,7
+Other,HatchSwatchMenuItemView,class,5
+Other,HatchTextStyle,struct,2
+Other,HatchThumbnailError,enum,3
+Other,HatchTigonHTTPClient,class,2
+Other,HatchToolEntryData,struct,8
+Other,HatchToolEntryData.CodingKeys,enum,8
+Other,HatchTransportEndReasons,struct,2
+Other,HatchTransportFailureKind,enum,7
+Other,HatchTransportHealth,struct,11
+Other,HatchTransportHealth.CodingKeys,enum,11
+Other,HatchWebAdmissionDecision,enum,3
+Other,HatchWebAdmissionReceipt,struct,5
+Other,HatchWebPelEvent,struct,28
+Other,HatchWebPelEvent.Kind,enum,3
+Other,HatchWebProbeResponse,enum,4
+Other,HatchWebUplRow,struct,17
+Other,HatchWidget,struct,5
+Other,HatchWidgetState,struct,2
+Other,HeldFrameVideoNSView,class,9
+Other,HeldFrameVideoView,struct,6
+Other,IWorkPanels,enum,0
+Other,IWorkPanels.Panel,struct,5
+Other,ImageGrid,struct,2
+Other,ImageGrid.CodingKeys,enum,2
+Other,ImageRightClickHandler,struct,3
+Other,ImageRightClickView,class,3
+Other,IncrementalInsertionFailure,enum,2
+Other,InlineEntity,struct,4
+Other,InlineEntity.CodingKeys,enum,4
+Other,InlineEntitySource,struct,3
+Other,InlineEntitySource.CodingKeys,enum,3
+Other,InlineEntityType,enum,3
+Other,InputGeneration,enum,0
+Other,InputGeneration.Value,struct,2
+Other,IntOverrideField,struct,3
+Other,InternalChoiceSetting,enum,7
+Other,InternalMenuContent,struct,3
+Other,InternalSetting,enum,36
+Other,JoinRegistrationWait,struct,2
+Other,JoinRegistrationWait.Acknowledgement,struct,2
+Other,JoinRegistrationWaitOutcome,enum,6
+Other,JoinRegistrationWaitRecord,struct,2
+Other,KeyChord,struct,3
+Other,KeyingRaise,enum,0
+Other,KeyingRaise.Element,struct,1
+Other,KeyingRaise.Keep,struct,9
+Other,KeyingRaise.Keep.Route,enum,2
+Other,KeyingRaise.Outcome,struct,4
+Other,KeyingRaise.PendingOrderFront,class,2
+Other,KeyingRaise.RaiseGate,struct,7
+Other,KeyingRaise.RaisedFlag,class,2
+Other,KeyingRaise.Watch,class,4
+Other,LabeledValuePayload,struct,2
+Other,LabeledValuePayload.CodingKeys,enum,2
+Other,LegacyCommandDecision,enum,3
+Other,LibraryHTMLWebView,struct,2
+Other,LibraryHTMLWebView.Coordinator,class,10
+Other,LiquidGlassCapsuleModifier,struct,3
+Other,LiquidGlassModifier,struct,4
+Other,ListeningBarsView,struct,1
+Other,ListeningPreparingDots,struct,3
+Other,LiveHatchClientTransportFactory,class,3
+Other,LiveHatchClientTransportHandle,class,4
+Other,MacOpenEdge,struct,2
+Other,MacOpenEdge.Open,struct,2
+Other,MarkdownEditorDirtyState,struct,1
+Other,MarkdownEditorWebView,struct,5
+Other,MarkdownEditorWebView.Coordinator,class,8
+Other,MenuActionTrampoline,class,1
+Other,MenuOwnership.Refusal,enum,3
+Other,MenuOwnership.UserActiveRefusal,struct,1
+Other,MessageAssistantEvent,struct,4
+Other,MicLevelMonitor,class,4
+Other,MosaicLoadState,class,7
+Other,MosaicPersistentLoads,class,4
+Other,MosaicPersistentLoads.Waiter,struct,3
+Other,MosaicRasterImageProvider,class,7
+Other,MuseProductionAvailabilityGate,class,7
+Other,NativeCommandTimeoutPolicy,struct,1
+Other,NetworkPathMonitor,class,5
+Other,NetworkRequestInfo,struct,9
+Other,NodeClient,class,22
+Other,NodeClient.DateArgOutcome,enum,3
+Other,NodeClient.OpenDocumentDecision,enum,2
+Other,NodeClient.RegistrationEvent,enum,2
+Other,NodeClient.WritePathResolution,enum,2
+Other,NodeCommandPreparationError,struct,2
+Other,NodeInvokeHumanWait,enum,0
+Other,NodeInvokeHumanWait.Budget,class,3
+Other,NodeInvokeHumanWait.OpenHumanWait,struct,2
+Other,NodeInvokeTracker,class,1
+Other,NodeInvokeValidationError,struct,3
+Other,NumberedTypeFocus,class,3
+Other,NumberedTypeFocus.Landed,struct,2
+Other,OCRReuse,enum,0
+Other,OCRReuse.Entry,struct,2
+Other,OCRReuse.Key,struct,11
+Other,OCRWords,enum,0
+Other,OCRWords.Word,struct,2
+Other,ObservedPages,class,1
+Other,ObservedPages.State,struct,4
+Other,OpenAppNameResolver,enum,0
+Other,OpenAppNameResolver.App,struct,3
+Other,OpenAppNameResolver.Resolution,enum,3
+Other,PageScan,struct,2
+Other,ParsedCodeBlock,struct,2
+Other,ParsedCodeBlock.CodingKeys,enum,2
+Other,ParsedContentBlock,enum,16
+Other,ParsedContentBlock.CodeBlockCodingKeys,enum,1
+Other,ParsedContentBlock.CodingKeys,enum,16
+Other,ParsedContentBlock.DividerCodingKeys,enum,0
+Other,ParsedContentBlock.HatchToolEntryCodingKeys,enum,1
+Other,ParsedContentBlock.HtmlWidgetCodingKeys,enum,1
+Other,ParsedContentBlock.ImageCodingKeys,enum,1
+Other,ParsedContentBlock.ImageGridCodingKeys,enum,1
+Other,ParsedContentBlock.LatexCodingKeys,enum,1
+Other,ParsedContentBlock.MarkdownCodingKeys,enum,2
+Other,ParsedContentBlock.OptionWidgetCodingKeys,enum,1
+Other,ParsedContentBlock.ProductCarouselCodingKeys,enum,1
+Other,ParsedContentBlock.SectionHeaderCodingKeys,enum,1
+Other,ParsedContentBlock.TableCodingKeys,enum,1
+Other,ParsedHTMLWidget,struct,2
+Other,ParsedHTMLWidget.CodingKeys,enum,2
+Other,ParsedImage,struct,9
+Other,ParsedImage.CodingKeys,enum,9
+Other,ParsedLatex,struct,4
+Other,ParsedLatex.CodingKeys,enum,4
+Other,ParsedOptionWidget,struct,6
+Other,ParsedOptionWidget.CodingKeys,enum,6
+Other,ParsedProductCarousel,struct,1
+Other,ParsedProductCarousel.CodingKeys,enum,1
+Other,ParsedProductItem,struct,6
+Other,ParsedProductItem.CodingKeys,enum,6
+Other,ParsedTable,struct,2
+Other,ParsedTable.CodingKeys,enum,2
+Other,ParsedTableRow,struct,2
+Other,ParsedTableRow.CodingKeys,enum,2
+Other,Paste,enum,0
+Other,Paste.OwnWrites,class,2
+Other,Paste.PendingWrite,class,7
+Other,Paste.ProviderSlot,class,2
+Other,Paste.ReadWatch,struct,3
+Other,Paste.SnapshotError,enum,2
+Other,Paste.TextProvider,class,5
+Other,PhonePayload,struct,3
+Other,PhonePayload.CodingKeys,enum,3
+Other,PillSnapPosition,enum,8
+Other,PlaygroundRouter,class,4
+Other,PopupReadGuard,enum,0
+Other,PopupReadGuard.Read,struct,4
+Other,ProcessLiveness.Verdict,enum,2
+Other,ProgressiveBlurBackdrop,struct,2
+Other,ProgressiveBlurNSView,class,3
+Other,ProgressiveBlurView,struct,3
+Other,ProgressiveBlurView.Direction,enum,2
+Other,PulseView,struct,6
+Other,RawTextScrollView,class,1
+Other,RawTextView,struct,2
+Other,RawTextView.Coordinator,class,4
+Other,RealtimeDeliveryGate,class,1
+Other,RecordingIndicator,struct,10
+Other,RecordingIndicator.Mode,enum,2
+Other,RecurrencePayload,struct,5
+Other,RecurrencePayload.CodingKeys,enum,5
+Other,RecurrenceRuleFactory,enum,0
+Other,RecurrenceRuleFactory.Directive,enum,3
+Other,RecurrenceRuleFactory.ParseError,enum,12
+Other,RendererNavigationDelegate,class,2
+Other,RepeatStopLoss,enum,0
+Other,RepeatStopLoss.Attempt,struct,4
+Other,RepeatStopLoss.State,struct,2
+Other,RepeatedFailureKeys,class,1
+Other,RepeatedRefusal,enum,0
+Other,RepeatedRefusal.Refusal,struct,4
+Other,RepeatedRefusal.Remembered,struct,2
+Other,RepeatedRefusal.State,struct,2
+Other,ResizeEdgeOverlay,class,10
+Other,ResizeEdgeOverlay.Edge,enum,8
+Other,ResizeEdges,struct,1
+Other,SameBundleInstances,class,5
+Other,SameBundleInstances.Instance,struct,3
+Other,SameBundleSpawns,struct,7
+Other,SameBundleSpawns.Late,struct,3
+Other,SandboxSchemeHandler,class,1
+Other,ScrollPosition,struct,2
+Other,SelectionMiss,struct,4
+Other,SelectionReadGuard,class,2
+Other,SelfInputGuard,class,7
+Other,SelfInputGuard.Drop,struct,2
+Other,SelfInputGuard.Kind,enum,2
+Other,SelfInputGuard.Step,struct,8
+Other,SettleOnce,class,1
+Other,ShimmerOverlay,struct,3
+Other,SidebarRowClick,enum,0
+Other,SidebarRowClick.Change,struct,2
+Other,SidebarRowClick.Outcome,struct,7
+Other,SidebarRowClick.Route,enum,3
+Other,SignatureMessage,struct,5
+Other,SoMAnnotator,class,3
+Other,SoMElement,struct,10
+Other,SoMHierarchyNode,struct,7
+Other,SoMRead,struct,15
+Other,SoMStableNumbering,struct,0
+Other,SoMStableNumbering.Entry,struct,5
+Other,SoMStableNumberingStore,class,3
+Other,SoundWaveView,struct,4
+Other,Source,struct,6
+Other,Source.CodingKeys,enum,6
+Other,SpawnedApps,class,6
+Other,SpawnedApps.App,struct,5
+Other,SpawnedApps.Decision,struct,4
+Other,SpawnedApps.Entry,struct,3
+Other,SpawnedApps.Reason,enum,4
+Other,SpreadsheetCell,enum,0
+Other,SpreadsheetCell.Entry,struct,6
+Other,StaleCause,enum,7
+Other,StaleCause.Entry,struct,2
+Other,StaleCause.Record,class,1
+Other,StaleElementReresolution,enum,0
+Other,StaleElementReresolution.Candidate,struct,7
+Other,StaleElementReresolution.Observed,struct,5
+Other,StopButton,struct,3
+Other,SurfaceTarget,enum,0
+Other,SurfaceTarget.Binding,struct,3
+Other,SyntheticKeystrokes,enum,0
+Other,SyntheticKeystrokes.Keystroke,struct,3
+Other,TerminationProgress,class,2
+Other,TypingBudget.Exceeded,struct,2
+Other,TypingFocus,enum,0
+Other,TypingFocus.LetterRun,struct,2
+Other,TypingFocus.TypeSelectOutcome,struct,2
+Other,TypingHold,class,5
+Other,TypingHold.Held,struct,2
+Other,UnverifiedChange,enum,0
+Other,UnverifiedChange.Step,struct,4
+Other,UserInputAttribution,class,10
+Other,UserInputAttribution.Click,struct,5
+Other,UserInputAttribution.Key,struct,2
+Other,UserInputAttribution.Source,enum,2
+Other,UserMention,struct,4
+Other,UserMention.CodingKeys,enum,4
+Other,ValidatedSelection,enum,0
+Other,ValidatedSelection.Entry,struct,5
+Other,ValidatedSelection.Key,struct,7
+Other,VideoFrameLoop,class,19
+Other,VideoFrameLoop.DecodeState,class,16
+Other,VideoThumbnailProvider,class,4
+Other,WWWSandboxRedirect,enum,0
+Other,WWWSandboxRedirect.Target,enum,2
+Other,WebSuggestionList,enum,0
+Other,WebSuggestionList.List,struct,3
+Voice and dictation,AudioCallInput,struct,3
+Voice and dictation,AudioCallInput.Source,enum,3
+Voice and dictation,AudioCallRoute,struct,4
+Voice and dictation,AudioCallRoute.Device,struct,2
+Voice and dictation,AudioCallRoute.Reroute,enum,2
+Voice and dictation,AudioDefaultDeviceChanges,struct,3
+Voice and dictation,AudioInputDeviceSnapshot,struct,9
+Voice and dictation,AudioInputDeviceWatcher,class,4
+Voice and dictation,AudioInputRouter,enum,0
+Voice and dictation,AudioInputRouter.CallStartLidRoute,struct,4
+Voice and dictation,AudioInputRouter.LidRouteReadCache,class,1
+Voice and dictation,AudioInputRouter.PickedCallInput,struct,2
+Voice and dictation,AudioInputUnavailability,enum,3
+Voice and dictation,ClientToolCall,struct,9
+Voice and dictation,ClientToolCall.CodingKeys,enum,9
+Voice and dictation,ComposerDictation,class,2
+Voice and dictation,ComposerVoiceControlLogic,struct,0
+Voice and dictation,ComposerVoiceControlLogic.DictationPhase,enum,3
+Voice and dictation,ComposerVoiceControlLogic.Input,struct,6
+Voice and dictation,DictationAudioEncoding,enum,2
+Voice and dictation,DictationAudioSpool,class,5
+Voice and dictation,DictationAudioSpool.State,class,4
+Voice and dictation,DictationAudioSpoolError,enum,5
+Voice and dictation,DictationChordTap,class,7
+Voice and dictation,DictationChordTap.TapChords,struct,4
+Voice and dictation,DictationChordTap.Trigger,enum,2
+Voice and dictation,DictationChordYieldPolicy,enum,0
+Voice and dictation,DictationChordYieldPolicy.Press,enum,2
+Voice and dictation,DictationCoordinator,class,13
+Voice and dictation,DictationCoordinator.Destination,enum,4
+Voice and dictation,DictationCoordinator.LiveStream,struct,3
+Voice and dictation,DictationCoordinator.Turn,struct,2
+Voice and dictation,DictationEndedBy,enum,19
+Voice and dictation,DictationFailureColumns,struct,9
+Voice and dictation,DictationFailureContext,struct,7
+Voice and dictation,DictationFailureContext.CloseInitiator,enum,3
+Voice and dictation,DictationFailureContext.SocketError,struct,2
+Voice and dictation,DictationFailureContext.Stage,enum,5
+Voice and dictation,DictationFailureDiagnostics,struct,14
+Voice and dictation,DictationFailureDiagnostics.Cause,enum,22
+Voice and dictation,DictationFinalizationEndedBy,enum,2
+Voice and dictation,DictationHandsFreeStop,struct,5
+Voice and dictation,DictationHoldPress,struct,1
+Voice and dictation,DictationKey,enum,9
+Voice and dictation,DictationLevelMapping,struct,3
+Voice and dictation,DictationLevelMeter,class,5
+Voice and dictation,DictationLiveFailure,enum,3
+Voice and dictation,DictationMediaKeyPresses,struct,2
+Voice and dictation,DictationMicrophoneNotifier,class,7
+Voice and dictation,DictationMicrophoneNotifier.Result,enum,4
+Voice and dictation,DictationPillFeedback,enum,2
+Voice and dictation,DictationSounds,class,2
+Voice and dictation,DictationStartMode,enum,11
+Voice and dictation,DictationStartingPress,struct,4
+Voice and dictation,DictationStartingPress.Stage,enum,4
+Voice and dictation,DictationSystemEvent,enum,6
+Voice and dictation,DictationTelemetry,class,4
+Voice and dictation,DictationTextInsertion,class,6
+Voice and dictation,DictationTextInsertion.Failure,enum,6
+Voice and dictation,DictationToggleKey,enum,9
+Voice and dictation,DictationTransportStats,struct,11
+Voice and dictation,DictationTurnRecord,struct,18
+Voice and dictation,DictationTurnRecord.Entry,enum,2
+Voice and dictation,EndoAudioCaptureCoordinator,class,5
+Voice and dictation,EndoAudioCaptureCoordinator.StartWaiter,struct,1
+Voice and dictation,EndoAudioCaptureError,enum,5
+Voice and dictation,EndoAudioCaptureOwner,enum,2
+Voice and dictation,EndoComposerDictation,class,10
+Voice and dictation,EndoDictationAutoEnd,enum,3
+Voice and dictation,EndoDictationBackend,struct,4
+Voice and dictation,EndoDictationCancellation,enum,11
+Voice and dictation,EndoDictationDependencies,struct,21
+Voice and dictation,EndoDictationHandle,class,61
+Voice and dictation,EndoDictationHeldAudio,struct,7
+Voice and dictation,EndoDictationOutcome,enum,4
+Voice and dictation,EndoDictationOutcome.Metadata,struct,3
+Voice and dictation,EndoDictationRequest,struct,7
+Voice and dictation,EndoDictationRequest.Limits,enum,3
+Voice and dictation,EndoDictationRequest.StartPolicy,enum,3
+Voice and dictation,EndoDictationReservation,struct,2
+Voice and dictation,EndoDictationSnapshot,struct,8
+Voice and dictation,EndoDictationSnapshot.Failure,enum,3
+Voice and dictation,EndoDictationSnapshot.Phase,enum,4
+Voice and dictation,EndoVoiceCallCommandHandler,struct,1
+Voice and dictation,HatchAvatarDarkCallClipPaths,struct,6
+Voice and dictation,HatchDictationRouting,enum,0
+Voice and dictation,HatchDictationRouting.Availability,struct,2
+Voice and dictation,HatchEmbeddedWebViewManager.DictationTarget,struct,3
+Voice and dictation,HatchEmbeddedWebViewManager.FailedCallChat,struct,1
+Voice and dictation,HatchEmbeddedWebViewManager.NativeVoiceCallActionRejection,enum,7
+Voice and dictation,HatchEmbeddedWebViewManager.VoiceCallGates,struct,2
+Voice and dictation,HatchEmbeddedWebViewManager.WebDictationTurn,struct,4
+Voice and dictation,HatchTTSClient,enum,0
+Voice and dictation,HatchTTSClient.Frame,struct,2
+Voice and dictation,HatchTTSClient.Frame.CodingKeys,enum,2
+Voice and dictation,HatchTTSClient.TTSError,enum,4
+Voice and dictation,IncrementalDictationInserter,class,1
+Voice and dictation,LiveDictationStreamer,class,9
+Voice and dictation,MessagesDBWatcher.CallbackTarget,class,1
+Voice and dictation,OggOpusEncodingPipeline,class,5
+Voice and dictation,OggOpusEncodingPipeline.Output,struct,3
+Voice and dictation,OggOpusStreamWriter,struct,9
+Voice and dictation,OggOpusStreamWriter.State,enum,3
+Voice and dictation,PageMicrophoneConfirmation,class,7
+Voice and dictation,ParsedContentBlock.ClientToolCallCodingKeys,enum,1
+Voice and dictation,PushToTalkKey,enum,6
+Voice and dictation,QuickChatVoiceCallEntry,struct,9
+Voice and dictation,RealtimeAudioFrameEncoder,class,6
+Voice and dictation,RecentVoiceCall,struct,5
+Voice and dictation,RecentVoiceCallLog,struct,1
+Voice and dictation,RecentVoiceCalls,class,1
+Voice and dictation,ToolCallInfo,struct,9
+Voice and dictation,VoiceCallAnalyticsEvent,struct,6
+Voice and dictation,VoiceCallAppearanceState,struct,4
+Voice and dictation,VoiceCallAppearanceSwitchTracker,struct,2
+Voice and dictation,VoiceCallAppearanceSwitchTracker.Pending,struct,3
+Voice and dictation,VoiceCallAudioDeviceObserver,class,4
+Voice and dictation,VoiceCallAudioOnlySubreason,enum,4
+Voice and dictation,VoiceCallAvatarActivityTimeline,struct,4
+Voice and dictation,VoiceCallAvatarAppearance,enum,2
+Voice and dictation,VoiceCallAvatarAppearancePolicy,enum,0
+Voice and dictation,VoiceCallAvatarAppearancePolicy.Slot,enum,3
+Voice and dictation,VoiceCallAvatarAppearanceTelemetry,struct,9
+Voice and dictation,VoiceCallAvatarLooks,class,6
+Voice and dictation,VoiceCallAvatarLooks.Look,struct,4
+Voice and dictation,VoiceCallAvatarLooks.Slot,enum,7
+Voice and dictation,VoiceCallAvatarPresentation,enum,4
+Voice and dictation,VoiceCallBotState,enum,5
+Voice and dictation,VoiceCallButtonImpressionLedger,class,2
+Voice and dictation,VoiceCallButtonSurface,enum,7
+Voice and dictation,VoiceCallCallFramingWrites,struct,6
+Voice and dictation,VoiceCallCaptionPanelController,class,7
+Voice and dictation,VoiceCallCaptionView,struct,2
+Voice and dictation,VoiceCallCaptions,struct,3
+Voice and dictation,VoiceCallCaptions.Line,struct,4
+Voice and dictation,VoiceCallCaptions.Speaker,enum,2
+Voice and dictation,VoiceCallCaptionsPreference,struct,3
+Voice and dictation,VoiceCallCaptureInputMonitor,class,11
+Voice and dictation,VoiceCallCaptureInputMonitor.WeakTarget,class,1
+Voice and dictation,VoiceCallCaptureInputTracker,struct,2
+Voice and dictation,VoiceCallChatScope,enum,2
+Voice and dictation,VoiceCallClipSet,struct,4
+Voice and dictation,VoiceCallConnectDiagnostics,struct,5
+Voice and dictation,VoiceCallConnectPoint,enum,12
+Voice and dictation,VoiceCallControlRail,struct,7
+Voice and dictation,VoiceCallControlRailStyle,enum,3
+Voice and dictation,VoiceCallControlSource,enum,7
+Voice and dictation,VoiceCallDarkListing,enum,3
+Voice and dictation,VoiceCallDarkStill,struct,2
+Voice and dictation,VoiceCallDarkStillSource,struct,4
+Voice and dictation,VoiceCallDefaultDeviceWatch,class,3
+Voice and dictation,VoiceCallDefaultDevices,struct,2
+Voice and dictation,VoiceCallDeferredStep,class,1
+Voice and dictation,VoiceCallDeskColor,enum,0
+Voice and dictation,VoiceCallDeskColor.RGB,struct,3
+Voice and dictation,VoiceCallDeskColorSampler,class,5
+Voice and dictation,VoiceCallDeviceSnapshot,struct,9
+Voice and dictation,VoiceCallDrawnAppearance,enum,3
+Voice and dictation,VoiceCallEmbodimentInputs,struct,15
+Voice and dictation,VoiceCallEmbodimentMedia,enum,5
+Voice and dictation,VoiceCallEmbodimentMeter,class,37
+Voice and dictation,VoiceCallEmbodimentPaintedClip,struct,2
+Voice and dictation,VoiceCallEmbodimentPlacement,enum,5
+Voice and dictation,VoiceCallEmbodimentPresentation,struct,1
+Voice and dictation,VoiceCallEmbodimentReason,enum,8
+Voice and dictation,VoiceCallEmbodimentSettle,struct,3
+Voice and dictation,VoiceCallEmbodimentSettle.Animations,struct,5
+Voice and dictation,VoiceCallEmbodimentSettle.Pending,struct,2
+Voice and dictation,VoiceCallEmbodimentSettle.Settled,struct,3
+Voice and dictation,VoiceCallEmbodimentStart,struct,3
+Voice and dictation,VoiceCallEmbodimentSurface,enum,2
+Voice and dictation,VoiceCallEmbodimentTimeline,struct,13
+Voice and dictation,VoiceCallEmbodimentTimeline.Row,struct,8
+Voice and dictation,VoiceCallEmbodimentTimeline.Totals,struct,9
+Voice and dictation,VoiceCallEndNoticePolicy.Surface,enum,3
+Voice and dictation,VoiceCallEndReason,struct,1
+Voice and dictation,VoiceCallEntrySource,enum,9
+Voice and dictation,VoiceCallEntryVariant,enum,3
+Voice and dictation,VoiceCallExitPolicy,enum,0
+Voice and dictation,VoiceCallExitPolicy.Wait,enum,2
+Voice and dictation,VoiceCallFloatingControlButtonStyle,struct,4
+Voice and dictation,VoiceCallFloatingControlButtonStyle.FloatingControlButton,struct,7
+Voice and dictation,VoiceCallFocusVideoWindowItem,struct,1
+Voice and dictation,VoiceCallFullScreenHold,struct,3
+Voice and dictation,VoiceCallGrow,struct,2
+Voice and dictation,VoiceCallHandshake.Input,struct,5
+Voice and dictation,VoiceCallHatchAppEvent,struct,6
+Voice and dictation,VoiceCallHatchAppImpression,struct,6
+Voice and dictation,VoiceCallHatchAppInteraction,struct,6
+Voice and dictation,VoiceCallHeaderButtonShownPolicy.Request,struct,3
+Voice and dictation,VoiceCallInputDeviceCheck,enum,4
+Voice and dictation,VoiceCallInputReading,enum,2
+Voice and dictation,VoiceCallJoinReceipt,struct,12
+Voice and dictation,VoiceCallJoinResult,struct,2
+Voice and dictation,VoiceCallJoinTracker,class,3
+Voice and dictation,VoiceCallLightReason,enum,5
+Voice and dictation,VoiceCallLiveAvatarClip,struct,4
+Voice and dictation,VoiceCallLiveAvatarClip.Handover,enum,2
+Voice and dictation,VoiceCallLiveAvatarClipPolicy,enum,0
+Voice and dictation,VoiceCallLiveAvatarClipPolicy.Candidate,struct,2
+Voice and dictation,VoiceCallLiveAvatarClipPolicy.Choice,struct,2
+Voice and dictation,VoiceCallLiveAvatarClipShape,enum,2
+Voice and dictation,VoiceCallLiveAvatarNoticeChip,struct,2
+Voice and dictation,VoiceCallLiveAvatarRevealFence,struct,2
+Voice and dictation,VoiceCallLiveAvatarSwap,struct,18
+Voice and dictation,VoiceCallLiveAvatarSwap.Notice,enum,3
+Voice and dictation,VoiceCallLiveAvatarSwap.Outcome,enum,2
+Voice and dictation,VoiceCallLiveAvatarSwap.Reaction,struct,7
+Voice and dictation,VoiceCallLiveAvatarSwap.Reaction.NoticeChange,enum,3
+Voice and dictation,VoiceCallLiveAvatarSwap.Shown,enum,3
+Voice and dictation,VoiceCallLiveAvatarTelemetry,struct,10
+Voice and dictation,VoiceCallLiveAvatarUpdate,struct,9
+Voice and dictation,VoiceCallLiveAvatarUpdate.DecodeError,enum,2
+Voice and dictation,VoiceCallLiveAvatarUpdate.DisplayCrop,struct,3
+Voice and dictation,VoiceCallLiveAvatarUpdate.PresentationOutcome,enum,2
+Voice and dictation,VoiceCallLiveAvatarUpdate.Status,enum,3
+Voice and dictation,VoiceCallLocationCallState,struct,5
+Voice and dictation,VoiceCallLocationFix,struct,4
+Voice and dictation,VoiceCallLocationProvider,class,6
+Voice and dictation,VoiceCallMainWindowRail,struct,3
+Voice and dictation,VoiceCallMainWindowRailLayer,struct,2
+Voice and dictation,VoiceCallMainWindowTransition,enum,2
+Voice and dictation,VoiceCallMainWindowTransitions,struct,2
+Voice and dictation,VoiceCallMainWindowTransitions.End,enum,4
+Voice and dictation,VoiceCallManager,class,130
+Voice and dictation,VoiceCallManager.CallStartDevices,struct,5
+Voice and dictation,VoiceCallManager.RegistrationWait,struct,3
+Voice and dictation,VoiceCallMediaEndpoint,struct,4
+Voice and dictation,VoiceCallMediaEndpoint.VipType,enum,2
+Voice and dictation,VoiceCallMediaEndpointFailure,enum,3
+Voice and dictation,VoiceCallMediaEndpointLookup,enum,4
+Voice and dictation,VoiceCallMediaEndpointLookupRace.Race,class,4
+Voice and dictation,VoiceCallMediaEndpointLookupResult,struct,2
+Voice and dictation,VoiceCallMediaEndpointMemory,struct,1
+Voice and dictation,VoiceCallMediaEndpointMemory.Entry,struct,5
+Voice and dictation,VoiceCallMediaEndpointMemory.Entry.CodingKeys,enum,5
+Voice and dictation,VoiceCallMediaEndpointStart,class,7
+Voice and dictation,VoiceCallMediaEndpointStore,class,4
+Voice and dictation,VoiceCallMediaRoute,struct,4
+Voice and dictation,VoiceCallMediaRoute.Reason,enum,7
+Voice and dictation,VoiceCallMicrophoneSpeechGate,struct,3
+Voice and dictation,VoiceCallMissingInput,enum,4
+Voice and dictation,VoiceCallNetworkPathObserver,class,8
+Voice and dictation,VoiceCallPageChatHost,struct,2
+Voice and dictation,VoiceCallPagePressWatch,struct,2
+Voice and dictation,VoiceCallPagePressWatch.Outcome,enum,2
+Voice and dictation,VoiceCallPagePressWatch.Press,struct,7
+Voice and dictation,VoiceCallPhase,enum,4
+Voice and dictation,VoiceCallPictureInPictureGeometry,enum,0
+Voice and dictation,VoiceCallPictureInPictureGeometry.ResizeCorner,struct,2
+Voice and dictation,VoiceCallPictureInPictureGeometry.ResizeCorner.Horizontal,enum,2
+Voice and dictation,VoiceCallPictureInPictureGeometry.ResizeCorner.Vertical,enum,2
+Voice and dictation,VoiceCallPictureInPicturePlacement,struct,2
+Voice and dictation,VoiceCallPictureInPicturePlacement.CodingKeys,enum,2
+Voice and dictation,VoiceCallPictureInPicturePlacement.Edge,enum,2
+Voice and dictation,VoiceCallPictureInPictureResizeBandView,class,7
+Voice and dictation,VoiceCallPictureInPictureResizeHandle,struct,6
+Voice and dictation,VoiceCallPictureInPictureView,struct,2
+Voice and dictation,VoiceCallPictureInPictureView.KeyboardTarget,enum,2
+Voice and dictation,VoiceCallPillStatus,struct,4
+Voice and dictation,VoiceCallPlaceholderAvatar,enum,4
+Voice and dictation,VoiceCallPlaceholderAvatarView,struct,4
+Voice and dictation,VoiceCallPortrait,struct,4
+Voice and dictation,VoiceCallPortraitFraming,struct,2
+Voice and dictation,VoiceCallPortraitFramingMemory,struct,1
+Voice and dictation,VoiceCallPortraitFramingState,struct,3
+Voice and dictation,VoiceCallPortraitFramingState.Admission,struct,2
+Voice and dictation,VoiceCallPresentation,enum,4
+Voice and dictation,VoiceCallPreviewHold,struct,1
+Voice and dictation,VoiceCallRecentAvatarLooks,class,7
+Voice and dictation,VoiceCallRejoinMachine,struct,4
+Voice and dictation,VoiceCallRejoinMachine.Outcome,enum,3
+Voice and dictation,VoiceCallRejoinMachine.Stage,enum,4
+Voice and dictation,VoiceCallResizeArc,struct,2
+Voice and dictation,VoiceCallServerControl,enum,2
+Voice and dictation,VoiceCallServerHangUp,struct,4
+Voice and dictation,VoiceCallShortcutBinding,enum,3
+Voice and dictation,VoiceCallSquareClipStage,struct,9
+Voice and dictation,VoiceCallSquareClipStage.DeskSample,struct,2
+Voice and dictation,VoiceCallSquareStreamEdges,struct,2
+Voice and dictation,VoiceCallStartRefusal,struct,7
+Voice and dictation,VoiceCallStartRefusal.Detail,enum,25
+Voice and dictation,VoiceCallStartRefusal.NativePress,enum,5
+Voice and dictation,VoiceCallStartRefusal.Notice,enum,7
+Voice and dictation,VoiceCallStartRefusal.Reason,enum,21
+Voice and dictation,VoiceCallStartRefusal.Stage,enum,6
+Voice and dictation,VoiceCallStreamLayout,struct,3
+Voice and dictation,VoiceCallSurfaceController,class,49
+Voice and dictation,VoiceCallSurfaceController.HeaderAvatarAnchor,struct,5
+Voice and dictation,VoiceCallSurfaceImpressionLedger,struct,2
+Voice and dictation,VoiceCallSurfaceKind,enum,3
+Voice and dictation,VoiceCallSurfaceLifecycle,struct,2
+Voice and dictation,VoiceCallTaskScheduler,class,1
+Voice and dictation,VoiceCallTurnLatency,struct,8
+Voice and dictation,VoiceCallTurnLatency.Open,struct,5
+Voice and dictation,VoiceCallTurnLatency.Outcome,enum,6
+Voice and dictation,VoiceCallTurnLatency.Segment,struct,2
+Voice and dictation,VoiceCallTurnLatency.Turn,struct,6
+Voice and dictation,VoiceCallUserSpeechState,enum,3
+Voice and dictation,VoiceCallVideoAspect,enum,2
+Voice and dictation,VoiceCallVideoConfig,enum,0
+Voice and dictation,VoiceCallVideoConfig.Crop,struct,4
+Voice and dictation,VoiceCallVideoContainerView,class,2
+Voice and dictation,VoiceCallVideoFrameTelemetry,struct,6
+Voice and dictation,VoiceCallVideoHost,enum,3
+Voice and dictation,VoiceCallVideoLayer,struct,4
+Voice and dictation,VoiceCallVideoShape,enum,2
+Voice and dictation,VoiceCallVoiceConfig,struct,2
+Voice and dictation,VoiceCallWaitGate,class,1
+Voice and dictation,VoiceCallWaitGate.Waiter,struct,2
+Voice and dictation,VoiceCallWindowCloseObserver.Coordinator,class,3
+Voice and dictation,VoiceCallWindowCloseObserver.WindowObservationView,class,1
+Voice and dictation,VoiceCallWorkingEarcon,struct,3
+Voice and dictation,VoiceCallWorkingEarcon.VoicePhase,enum,4
+Voice and dictation,VoiceCallWorkingEarconPlayback,struct,2
+Voice and dictation,VoiceInputMode,enum,2
+Voice and dictation,VoyagerASRError,enum,6
+Voice and dictation,VoyagerAudioUplink,class,9
+Voice and dictation,VoyagerDiarizationTranscript,enum,0
+Voice and dictation,VoyagerDiarizationTranscript.Boundary,struct,2
+Voice and dictation,VoyagerDiarizationTranscript.Span,struct,2
+Voice and dictation,VoyagerDiarizationTranscript.State,struct,3
+Voice and dictation,VoyagerDiarizationTranscript.State.Word,struct,3
+Voice and dictation,VoyagerDiarizationTranscript.Turn,struct,3
+Voice and dictation,VoyagerDuplexDictationBackend,class,0
+Voice and dictation,VoyagerDuplexHandshake,enum,0
+Voice and dictation,VoyagerDuplexHandshake.Options,struct,8
+Voice and dictation,VoyagerDuplexTranscriptionMode,enum,2
+Voice and dictation,VoyagerDuplexTransport,class,38
+Voice and dictation,VoyagerDuplexTransport.Candidate,struct,6
+Voice and dictation,VoyagerDuplexTransport.Config,struct,7
+Voice and dictation,VoyagerDuplexTransport.ConnectRedialOutcome,enum,3
+Voice and dictation,VoyagerDuplexTransport.DrainWaiter,struct,2
+Voice and dictation,VoyagerDuplexTransport.Environment,struct,3
+Voice and dictation,VoyagerDuplexTransport.OutboundMessage,struct,3
+Voice and dictation,VoyagerDuplexTransport.OutboundMessage.Payload,enum,2
+Voice and dictation,VoyagerDuplexTransportFailure,enum,7
+Voice and dictation,VoyagerDuplexTransportMetrics,struct,5
+Voice and dictation,VoyagerDuplexWebSocketCallbacks,struct,3
+Voice and dictation,VoyagerMacDictationResume,struct,8
+Voice and dictation,VoyagerPushToTalkTranscriptState,struct,6
+Voice and dictation,VoyagerReplayAudioQueue,struct,7
+Windows and preferences,AgentKeySighting.Window,struct,3
+Windows and preferences,AmbientDragOverlay,class,0
+Windows and preferences,AmbientDragState,enum,2
+Windows and preferences,AmbientLayout,enum,4
+Windows and preferences,AppPreferences,class,44
+Windows and preferences,AppearanceMode,enum,3
+Windows and preferences,AppearanceSettings,class,5
+Windows and preferences,BlenderWindowText,enum,0
+Windows and preferences,BlenderWindowText.Piece,struct,3
+Windows and preferences,BoundWindows,struct,1
+Windows and preferences,BoundWindows.Entry,struct,5
+Windows and preferences,BugReportWindowAccessor,struct,1
+Windows and preferences,BugReportWindowAccessor.WindowAwareView,class,1
+Windows and preferences,CharacterWindowState,enum,4
+Windows and preferences,ChatThemeID,enum,9
+Windows and preferences,ChatThemeKey,struct,0
+Windows and preferences,ChatThemeProvider,struct,3
+Windows and preferences,ChatThemeSpec,struct,10
+Windows and preferences,ClippyIPSettings,class,2
+Windows and preferences,CustomShortcutStore,class,4
+Windows and preferences,DebugDevSettingsSection,struct,3
+Windows and preferences,DeferredWindowContent,struct,2
+Windows and preferences,DeviceApprovalBindingError,enum,2
+Windows and preferences,DeviceApprovalReuseKey,struct,2
+Windows and preferences,DeviceApprovalRoute,enum,3
+Windows and preferences,DeviceRecipientApprovalError,enum,6
+Windows and preferences,DeviceRecipientApprovalResponse,enum,2
+Windows and preferences,DeviceRecipientSend,struct,7
+Windows and preferences,DeviceRecipientSend.Recipient,struct,2
+Windows and preferences,DeviceSendExecutionLedger,class,3
+Windows and preferences,DeviceSendExecutionLedger.Admission,enum,5
+Windows and preferences,DeviceSendExecutionLedger.Receipt,struct,2
+Windows and preferences,DeviceSendExecutionLedger.Receipt.CodingKeys,enum,2
+Windows and preferences,DeviceSendExecutionLedger.Reservation,struct,3
+Windows and preferences,Dock,enum,0
+Windows and preferences,Dock.Item,struct,5
+Windows and preferences,Dock.Resolution,enum,4
+Windows and preferences,DockAttentionSuppressor,class,4
+Windows and preferences,DoubleOptionTapShortcutHandler,class,2
+Windows and preferences,DoubleOptionTapStateMachine,struct,1
+Windows and preferences,DoubleOptionTapStateMachine.State,enum,5
+Windows and preferences,EarlyWindowRead,class,3
+Windows and preferences,EndoAppearanceModeCommandHandler,struct,1
+Windows and preferences,ExtractionLaunch,class,1
+Windows and preferences,FirstRunWindowTransition,class,4
+Windows and preferences,FirstRunWindowView,struct,3
+Windows and preferences,FocusGuard.KeyboardChord,struct,3
+Windows and preferences,ForegroundReturnWindow,struct,3
+Windows and preferences,FullChatWindowContentView,struct,3
+Windows and preferences,HatchBehindWindowGlass,struct,1
+Windows and preferences,HatchChatThemeAccent,class,1
+Windows and preferences,HatchClient.InFlightConnectAttempt,struct,2
+Windows and preferences,HatchEmbedActionPolicy.SettingsGrant,enum,14
+Windows and preferences,HatchEmbedActionPolicy.SettingsWriteBinding,struct,5
+Windows and preferences,HatchEmbedActionPolicy.SettingsWriteQueue,class,1
+Windows and preferences,HatchFullWindowConfigurator,struct,0
+Windows and preferences,HatchFullWindowConfigurator.Coordinator,class,1
+Windows and preferences,HatchFullWindowDelegate,class,1
+Windows and preferences,HatchListSectionLayout,struct,7
+Windows and preferences,HatchListSectionRowsLayout,struct,3
+Windows and preferences,HatchSettings,class,71
+Windows and preferences,HatchSettings.RefusalNameStep,enum,4
+Windows and preferences,HatchSurfaceLayout,struct,4
+Windows and preferences,HatchSurfaceLayout.CornerMask,enum,2
+Windows and preferences,HatchSurfaceLayout.Kind,enum,2
+Windows and preferences,HatchSurfaceLayout.ResizeOverlayKind,enum,2
+Windows and preferences,HatchThemeColors,struct,7
+Windows and preferences,HatchThemeColorsKey,struct,0
+Windows and preferences,HatchWindowDragRegions,class,2
+Windows and preferences,HotkeyBinding,enum,5
+Windows and preferences,InternalSettingsStore,class,4
+Windows and preferences,KeyboardFocusRead,struct,7
+Windows and preferences,KeyboardFocusRecorder,class,5
+Windows and preferences,KeyboardLayout,enum,0
+Windows and preferences,KeyboardLayout.Key,struct,2
+Windows and preferences,KeyboardShortcutDisplay,struct,3
+Windows and preferences,KeyboardShortcutNotice,struct,3
+Windows and preferences,KeyboardShortcutNotice.Kind,enum,2
+Windows and preferences,LaunchedApps,enum,0
+Windows and preferences,LaunchedApps.Decision,enum,2
+Windows and preferences,LaunchedApps.Kept,struct,5
+Windows and preferences,LaunchedApps.KeptReason,enum,4
+Windows and preferences,LaunchedApps.Launch,struct,5
+Windows and preferences,LaunchedApps.Quit,struct,3
+Windows and preferences,LaunchedApps.Window,struct,2
+Windows and preferences,MarkdownEditorThemePayload,struct,14
+Windows and preferences,MarkdownEditorThemePayload.CodingKeys,enum,14
+Windows and preferences,MenuBarBorrow,enum,0
+Windows and preferences,MenuBarBorrow.Recorder,class,2
+Windows and preferences,MenuBarBorrow.Records,struct,2
+Windows and preferences,MenuBarViewModel,class,3
+Windows and preferences,MenuShortcutMatch,struct,3
+Windows and preferences,NodeClient.DateWindowOutcome,enum,2
+Windows and preferences,OffSpaceWindow,struct,3
+Windows and preferences,OnboardingWindowConfigurator,struct,1
+Windows and preferences,OnboardingWindowConfigurator.ConfiguringView,class,2
+Windows and preferences,QuickChatDragHighlightModifier,struct,2
+Windows and preferences,QuickChatDraggableBackgroundModifier,struct,1
+Windows and preferences,QuickChatDraggableHeaderModifier,struct,2
+Windows and preferences,QuickChatLayout,enum,2
+Windows and preferences,RefreshSingleFlight,struct,2
+Windows and preferences,RememberedDeviceCookie,struct,6
+Windows and preferences,RememberedDeviceCookie.CodingKeys,enum,6
+Windows and preferences,RequiredUpdateUserDriver,class,4
+Windows and preferences,SameBundleInstances.Window,struct,2
+Windows and preferences,SameBundleSpawns.Window,struct,2
+Windows and preferences,SelectedWindow,class,4
+Windows and preferences,ShortcutHintTooltip,struct,1
+Windows and preferences,ShortcutOptionPolicy,enum,0
+Windows and preferences,ShortcutOptionPolicy.Lane,enum,4
+Windows and preferences,ShortcutOptionPolicy.MenuOption,struct,4
+Windows and preferences,ShortcutRecorderField,struct,4
+Windows and preferences,ShortcutRecorderNSView,class,10
+Windows and preferences,ShortcutRecorderOwner,enum,4
+Windows and preferences,ShortcutRecorderPanel,class,2
+Windows and preferences,ShortcutRecorderPanelView,struct,4
+Windows and preferences,ShortcutRecordingRejection,enum,4
+Windows and preferences,SiblingHotkeyProbe,enum,0
+Windows and preferences,SiblingHotkeyProbe.Signature,enum,2
+Windows and preferences,SkyLightBridge,class,16
+Windows and preferences,SkyLightBridge.KeyWindowPreparation,struct,3
+Windows and preferences,SkyLightBridge.KeyWindowRecords,struct,4
+Windows and preferences,SkyLightBridge.KeyboardRecipient,struct,8
+Windows and preferences,SkyLightBridge.PressOpenedKeyWindow,struct,2
+Windows and preferences,SkyLightBridge.WindowLevelShortcutTarget,struct,2
+Windows and preferences,SoMAnnotator.WindowAX,struct,3
+Windows and preferences,SpaceShortcuts,enum,0
+Windows and preferences,SpaceShortcuts.HotKey,struct,5
+Windows and preferences,SpawnedApps.Window,struct,4
+Windows and preferences,SystemAttention,class,6
+Windows and preferences,UnboundWindows,enum,0
+Windows and preferences,UnboundWindows.NoChangeStreak,struct,2
+Windows and preferences,UnboundWindows.Window,struct,9
+Windows and preferences,UpdaterManager,class,36
+Windows and preferences,UpdaterManager.AppcastProbeFailure,struct,6
+Windows and preferences,UpdaterManager.AppcastProbeFailure.Reason,enum,5
+Windows and preferences,UserPresence,class,4
+Windows and preferences,UserSettingsStore,class,15
+Windows and preferences,UserSettingsStore.Migration,struct,5
+Windows and preferences,UserSettingsStore.Operation,class,2
+Windows and preferences,UserSettingsStore.Operation.Completion,struct,2
+Windows and preferences,UserSettingsStore.Persistence,struct,2
+Windows and preferences,UserSettingsStore.PublishedState,struct,2
+Windows and preferences,UserSettingsStore.Snapshot,struct,4
+Windows and preferences,UserSettingsStore.State,struct,8
+Windows and preferences,UserSettingsStore.Value,enum,2
+Windows and preferences,ValidatedSelection.WindowServerState,struct,1
+Windows and preferences,ValidatedSelection.WindowServerState.Window,struct,4
+Windows and preferences,WWWIPSettings,class,3
+Windows and preferences,WidgetStateUpdatedEvent,struct,4
+Windows and preferences,WindowAXRead,enum,3
+Windows and preferences,WindowChangeGuard.Refusal,struct,1
+Windows and preferences,WindowCheckRead,struct,3
+Windows and preferences,WindowCheckRead.Outcome,enum,3
+Windows and preferences,WindowDragHandle,struct,8
+Windows and preferences,WindowDragHandle.DragHandleNSView,class,12
+Windows and preferences,WindowElements.Found,class,3
+Windows and preferences,WindowImageRoute,enum,0
+Windows and preferences,WindowImageRoute.Source,enum,4
+Windows and preferences,WindowOpeningShortcut,struct,4
+Windows and preferences,WindowRefusals,enum,0
+Windows and preferences,WindowRefusals.Sides,struct,2
+Windows and preferences,WindowRefusals.Unresolved,struct,3
+Windows and preferences,WindowRestore,enum,0
+Windows and preferences,WindowRestore.AgentWindow,struct,3
+Windows and preferences,WindowRestore.NotReturned,struct,2
+Windows and preferences,WindowRestore.Residue,struct,5
+Windows and preferences,WindowRestore.Residue.Reason,enum,4
+Windows and preferences,WindowSpaces,enum,0
+Windows and preferences,WindowSpaces.Vetting,enum,2
+Windows and preferences,WindowTopDragStrip,struct,3

@@ -1,0 +1,65 @@
+name: Windows beta
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2025
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile application and isolated tests
+        shell: pwsh
+        run: |
+          python -B tools/build_preview.py --release
+          if ($LASTEXITCODE) { throw 'Release compilation failed' }
+          python -B tools/build_preview.py --shell-test
+          if ($LASTEXITCODE) { throw 'Test compilation failed' }
+      - name: Verify version, checksum and offline tests
+        shell: pwsh
+        run: |
+          $version = (Get-Item release/Amused.exe).VersionInfo.ProductVersion
+          if ($env:GITHUB_REF_TYPE -eq 'tag' -and $env:GITHUB_REF_NAME -cne "v$version") { throw 'Version and tag differ' }
+          $hash = (Get-FileHash release/Amused.exe -Algorithm SHA256).Hash
+          if ((Get-Content release/Amused.exe.sha256) -ne "$hash  Amused.exe") { throw 'Checksum mismatch' }
+          $test = Start-Process -FilePath build/ShellCheck.exe -ArgumentList '--ci' -WindowStyle Hidden -Wait -PassThru
+          Get-Content build/ShellCheck/result.txt
+          if ($test.ExitCode) { throw 'Offline checks failed' }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: amused-windows-x64
+          path: |
+            release/Amused.exe
+            release/Amused.exe.sha256
+          if-no-files-found: error
+  publish:
+    needs: build
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: amused-windows-x64
+      - name: Publish unsigned beta for a matching tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum --check Amused.exe.sha256
+          gh release create "$GITHUB_REF_NAME" Amused.exe Amused.exe.sha256 \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease \
+            --title "Amused (Unofficial Muse for Windows) $GITHUB_REF_NAME · Beta" \
+            --notes "Independent of Meta. Unsigned Windows 11 x64 app. Download Amused.exe and verify it against Amused.exe.sha256. Requires WebView2. See the [README](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/README.md) for setup and known limits." --generate-notes

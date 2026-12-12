@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible problem with the unofficial Windows companion.
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Use fictional data. Omit chats, account details, login codes, cookies, profiles, private file paths and personal screenshots.
+  - type: input
+    id: versions
+    attributes:
+      label: Amused, Windows and WebView2 versions
+      description: Open More → About Amused for the app and runtime versions.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it with sample data?
+      description: Mention whether this happens in the main window, Quick Chat, Quick draft or offline lab.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true

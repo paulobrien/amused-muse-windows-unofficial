@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to Amused.
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do on Windows?
+      description: Use an invented example. Public issues must omit account details, private conversations and documents.
+    validations:
+      required: true
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: How should it work?
+      description: Describe the controls, expected result and any privacy or accessibility considerations.
+    validations:
+      required: true

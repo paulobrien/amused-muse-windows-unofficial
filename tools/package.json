@@ -1,0 +1,7 @@
+{
+  "name": "muse-local-interface-check",
+  "private": true,
+  "devDependencies": {
+    "acorn": "8.16.0"
+  }
+}
