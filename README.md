@@ -2,7 +2,7 @@
 
 **UNOFFICIAL. This independent project is not made, endorsed or supported by Meta.** It opens [muse.ai](https://muse.ai/) in a dedicated Windows window. Press **Ctrl+Alt+Space** to bring a conversation above another app. Type or dictate a draft, collect files, then choose what to share.
 
-**Version 0.4.0 · Public beta** · [Release notes](docs/releases/v0.4.0.md) · Windows 11 x64 · One unsigned executable · [Privacy](PRIVACY.md) · [MIT licence](LICENSE)
+**Version 0.4.1 · Public beta** · [Release notes](docs/releases/v0.4.1.md) · Windows 11 x64 · One unsigned executable · [Privacy](PRIVACY.md) · [MIT licence](LICENSE)
 
 [Get started](#get-started) · [Shortcuts](#windows-controls) · [Privacy](#privacy-and-local-data) · [Troubleshooting](#troubleshooting) · [Build](#build-from-source) · [Contribute](#contributing)
 
@@ -50,7 +50,7 @@ Compare the full hash with the value published for that exact asset and version.
 
 <p align="center"><em>Quick draft and the Windows menu in dark mode. The screenshots use sample data and example settings.</em></p>
 
-Open **More** with the **…** button in the title bar or **Alt+M** while the page has focus. Right-click the waveform icon in the Windows notification area for the same menu. Drag the empty part of the title bar to move the window. Double-click it to maximise or restore.
+Open **More** with the **…** button in the title bar or **Alt+M** while the page has focus. Right-click the waveform icon in the Windows notification area for the same menu. Drag the empty part of the title bar to move the window. Double-click it to maximise or restore. Maximising leaves room for the Windows taskbar.
 
 | Control | What it does |
 | --- | --- |
@@ -78,7 +78,7 @@ Choose **More → Settings** and click **Appearance** on the right to cycle thro
 
 - **Start minimised to tray** hides the main window at launch. Use the tray icon or launch the executable again to show it. Use **Start at sign-in** separately if you want automatic startup.
 - **Keep full window on top** and **Keep Quick Chat on top** work independently. Only Quick Chat is pinned by default.
-- **Check now** queries this project's public GitHub releases, including betas. **Check GitHub daily for updates** is opt-in. Use **View releases** to download a newer build yourself.
+- **Check now** queries this project's public GitHub releases, including betas. **Check GitHub daily for updates** is on by default. Turn it off in **More → Settings** and choose **Save** to stop automatic checks. Upgrades keep your saved setting, including an off setting saved by v0.4.0. Use **View releases** to download a newer build yourself.
 - **Sign out…** asks before clearing this app's cookies, cache and site storage. It closes the page and removes the local Quick draft on confirmation. Save your work first. Your online chats, other browsers and window preferences remain unchanged.
 
 ### Quick Chat and Quick draft
@@ -159,7 +159,7 @@ The connected host disables WebView2 host objects, web messaging, password autos
 ## Updating and uninstalling
 
 - **Switch from an earlier build.** If you enabled **Start at sign-in**, disable it in the old copy. Quit it from the tray, launch `Amused.exe` and re-enable startup if desired. Amused keeps the same Windows preferences and web profile.
-- **Update in place.** Save any draft, choose **More → Quit Amused**, then replace the old executable with the new one. Check **About Amused** after reopening. The optional daily check only announces newer versions. Downloads and installation are manual.
+- **Update in place.** Save any draft, choose **More → Quit Amused**, then replace the old executable with the new one. Check **About Amused** after reopening. The daily check only announces newer versions. Downloads and installation are manual.
 - **Move the app.** Turn off **Start at sign-in** before moving the file and enable it from the new location if desired. An older development build and the release share a profile and a single-instance signal. Quit the running copy before switching.
 - **Remove the app.** Sign out locally, turn off **Start at sign-in**, quit from the menu, then delete `Amused.exe`. If you also want to clear the local session and preferences, remove only `%LOCALAPPDATA%\MuseWindowsCompanion` after quitting. That removes local data for all companion builds under that Windows user. It leaves your online account and downloaded documents in place.
 

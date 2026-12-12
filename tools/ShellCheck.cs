@@ -161,12 +161,49 @@ static class ShellCheck
         Check(DocumentTypes.CanSave("file.txt",target+".TXT") &&
             !DocumentTypes.CanSave("file.txt",target+".pdf") && !DocumentTypes.CanSave("file.txt",existing),
             "Only save to a new name with the original extension");
+        string cleanPath=Path.Combine(folder,Guid.NewGuid().ToString("N")+".xml");
+        Check(DesktopPreferences.Load(cleanPath).CheckUpdates,"New installs check for updates by default");
+        string legacy=Path.Combine(folder,"legacy.xml");
+        File.WriteAllText(legacy,"<windows><shortcut>0</shortcut></windows>");
+        var migrated=DesktopPreferences.Load(legacy);
+        Check(migrated.CheckUpdates,"Older profiles without an update preference use the new default");
+        migrated.CheckUpdates=false;
+        Check(migrated.Save(legacy) && !DesktopPreferences.Load(legacy).CheckUpdates,"Preserve an update opt-out across launches");
+        migrated.CheckUpdates=true;
+        Check(migrated.Save(legacy) && DesktopPreferences.Load(legacy).CheckUpdates,"Remember re-enabled update checks");
         string malformed=Path.Combine(folder,"malformed.xml");
         File.WriteAllText(malformed,"<windows><shortcut>");
         var defaults=DesktopPreferences.Load(malformed);
         Check(!defaults.CheckUpdates && !defaults.Notifications && !defaults.StartHidden &&
             !defaults.Floating && defaults.Voice==Keys.None && defaults.PinQuick && !defaults.PinMain,
-            "Corrupt preferences restore visible startup and opt-in defaults");
+            "Unreadable preferences keep the window visible and suppress automatic checks");
+    }
+
+    static void CheckMonitorLayouts()
+    {
+        // Simulate a second monitor left of and above the primary one, with
+        // a 12 px horizontal and 8 px vertical sizing frame on each side.
+        var monitor=new Rectangle(-1920,-240,1920,1080);
+        foreach (var work in new[] {
+            new Rectangle(-1920,-240,1920,1032), new Rectangle(-1920,-192,1920,1032),
+            new Rectangle(-1872,-240,1872,1080), new Rectangle(-1920,-240,1872,1080), monitor
+        })
+        {
+            var frame=ChromeForm.MaximizedFrame(monitor,work,new Size(work.Width+24,work.Height+16));
+            frame.Offset(monitor.Location);
+            frame.Inflate(-12,-8);
+            Check(frame==work,"Monitor-relative maximise respects reserved space "+work);
+        }
+    }
+
+    static void CheckMaximized(ChromeForm window,string action)
+    {
+        var screen=Screen.FromControl(window);
+        var client=window.RectangleToScreen(window.ClientRectangle);
+        File.AppendAllText(log,"Maximize: monitor="+screen.Bounds+" work="+screen.WorkingArea+
+            " window="+window.Bounds+" client="+client+"\n");
+        Check(window.WindowState==FormWindowState.Maximized && screen.WorkingArea==client,
+            action+" fills the work area without covering the taskbar");
     }
 
     static void CheckReleaseAndRecovery()
@@ -210,6 +247,7 @@ static class ShellCheck
         CheckMicrophoneSession();
         CheckReleaseAndRecovery();
         CheckOfflinePolicies();
+        CheckMonitorLayouts();
         string cache = Release.PrepareComponents(folder);
         string loader = Path.Combine(cache,"WebView2Loader.dll");
         string reference = Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"WebView2Loader.dll");
@@ -220,6 +258,14 @@ static class ShellCheck
             "Repair corrupt test loader byte for byte");
         if (args.Length==1 && args[0]=="--ci") return 0;
         int exit = 1;
+        using (var startup=new ChromeForm { WindowState=FormWindowState.Maximized })
+        {
+            startup.Header.Complete();
+            startup.Controls.Add(startup.Header);
+            startup.Show();
+            CheckMaximized(startup,"Starting maximised");
+            startup.Close();
+        }
         using (var window = new ChromeForm { Size=new Size(Chrome.Px(1000),Chrome.Px(700)), MinimumSize=new Size(Chrome.Px(520),Chrome.Px(440)),
             Text="Amused shell check", Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath) })
         using (var primary = new WindowSignal("ShellCheck"))
@@ -234,7 +280,8 @@ static class ShellCheck
             var path = Path.Combine(folder,"settings.xml");
             File.WriteAllText(path,"<windows><shortcut>0</shortcut><main x='15' y='20' width='920' height='610'/></windows>");
             Check(DesktopPreferences.Load(path).Main.Width==Chrome.Px(920),"Migrate previous window size to system DPI");
-            var prefs = new DesktopPreferences { Shortcut=Keys.None, ToTray=true };
+            // Keep the test window offline. The settings demo below uses fresh app defaults.
+            var prefs = new DesktopPreferences { Shortcut=Keys.None, ToTray=true, CheckUpdates=false };
             Check(prefs.Save(path),"Write isolated preferences");
             var shell = new WindowsShell(window,s => File.AppendAllText(log,s+"\n"),path,()=>{},()=>{});
             strip.Complete();
@@ -285,8 +332,15 @@ static class ShellCheck
                         if (cycle==0) ClickMaximize(window,false);
                         else SendMessage(window.Handle,0xa3,(IntPtr)2,IntPtr.Zero);
                         await Task.Delay(250);
-                        Check(window.WindowState==FormWindowState.Maximized &&
-                            Screen.FromControl(window).WorkingArea.Contains(strip.PointToScreen(new Point(5,2))),"Maximize within work area");
+                        CheckMaximized(window,cycle==0 ? "Maximise button" : "Title bar double-click");
+                        if (cycle==1)
+                        {
+                            shell.Compact();
+                            Check(shell.IsQuick && window.WindowState==FormWindowState.Normal,"Leave maximised mode for Quick Chat");
+                            shell.Full();
+                            await Task.Delay(150);
+                            CheckMaximized(window,"Returning from Quick Chat");
+                        }
                         ClickMaximize(window,false);
                         await Task.Delay(250);
                         Check(window.WindowState==FormWindowState.Normal && window.Bounds==normal,"Restore original bounds");
@@ -305,7 +359,7 @@ static class ShellCheck
                         Capture(more.DropDown,"menu");
                     }
                     more.HideDropDown();
-                    using (var settings=new SettingsDialog(prefs,()=>Task.FromResult("No newer published build found."),"Checks include published beta builds. Downloads are manual."))
+                    using (var settings=new SettingsDialog(new DesktopPreferences(),()=>Task.FromResult("No newer published build found."),"Checks include published beta builds. Downloads are manual."))
                     {
                         settings.Show(window);
                         await Task.Delay(160);
@@ -317,7 +371,7 @@ static class ShellCheck
                         string file=Path.Combine(folder,"beta.xml");
                         Check(beta.Save(file),"Save beta settings");
                         beta=DesktopPreferences.Load(file);
-                        Check(beta.Appearance=="Light" && beta.StartHidden && beta.PinMain && !beta.PinQuick && beta.CheckUpdates,"Appearance, pinning, updates and hidden startup round trip");
+                        Check(beta.Appearance=="Light" && beta.StartHidden && beta.PinMain && !beta.PinQuick && !beta.CheckUpdates,"Appearance, pinning, updates and hidden startup round trip");
                         settings.Close();
                     }
                     Check(!DesktopPreferences.Load(path).Floating && DesktopPreferences.Load(path).Voice==Keys.None,

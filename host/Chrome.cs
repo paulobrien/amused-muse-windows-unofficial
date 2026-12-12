@@ -130,6 +130,21 @@ class ChromeForm : Form
         }
     }
 
+    [StructLayout(LayoutKind.Sequential)]
+    struct MinMaxInfo
+    {
+        public Point Reserved, MaxSize, MaxPosition, MinTrackSize, MaxTrackSize;
+    }
+
+    // The captionless sizing frame defaults to the entire monitor on maximise.
+    // Only the invisible resize border should extend beyond its work area.
+    internal static Rectangle MaximizedFrame(Rectangle monitor,Rectangle work,Size outerSize)
+    {
+        int dx=(outerSize.Width-work.Width)/2;
+        int dy=(outerSize.Height-work.Height)/2;
+        return new Rectangle(work.Left-monitor.Left-dx,work.Top-monitor.Top-dy,outerSize.Width,outerSize.Height);
+    }
+
     public void SystemCommand(int command)
     {
         SendMessage(Handle,0x112,(IntPtr)command,IntPtr.Zero);
@@ -143,6 +158,19 @@ class ChromeForm : Form
 
     protected override void WndProc(ref Message m)
     {
+        if (m.Msg==0x24 && MaximizeBox && FormBorderStyle==FormBorderStyle.Sizable) // WM_GETMINMAXINFO
+        {
+            base.WndProc(ref m); // Preserve WinForms' minimum and maximum tracking sizes.
+            var screen=Screen.FromHandle(m.HWnd);
+            var work=screen.WorkingArea;
+            var frame=MaximizedFrame(screen.Bounds,work,SizeFromClientSize(work.Size));
+            var info=(MinMaxInfo)Marshal.PtrToStructure(m.LParam,typeof(MinMaxInfo));
+            info.MaxPosition=frame.Location;
+            info.MaxSize=new Point(frame.Width,frame.Height);
+            Marshal.StructureToPtr(info,m.LParam,false);
+            m.Result=IntPtr.Zero;
+            return;
+        }
         // Report HTMAXBUTTON for Windows Snap. Without a stock caption the
         // button needs its own click handling, including dragging off to cancel.
         if (Header!=null && m.Msg==0xa1 && m.WParam==(IntPtr)9)

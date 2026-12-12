@@ -11,9 +11,9 @@ using Microsoft.Web.WebView2.Core;
 [assembly: AssemblyTitle("Amused")]
 [assembly: AssemblyDescription("Amused (Unofficial Muse for Windows)")]
 [assembly: AssemblyProduct("Amused")]
-[assembly: AssemblyVersion("0.4.0.0")]
-[assembly: AssemblyFileVersion("0.4.0.0")]
-[assembly: AssemblyInformationalVersion("0.4.0")]
+[assembly: AssemblyVersion("0.4.1.0")]
+[assembly: AssemblyFileVersion("0.4.1.0")]
+[assembly: AssemblyInformationalVersion("0.4.1")]
 
 static class Release
 {

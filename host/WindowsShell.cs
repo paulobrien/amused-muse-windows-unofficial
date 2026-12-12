@@ -45,7 +45,8 @@ sealed class DesktopPreferences
     public Keys Shortcut = DefaultKeys;
     public Keys Voice;
     public bool ToTray, Notifications, Maximized, Floating;
-    public bool StartHidden, PinMain, CheckUpdates;
+    public bool StartHidden, PinMain;
+    public bool CheckUpdates=true;
     public bool PinQuick=true;
     public string Appearance="System";
     public long LastCheck;
@@ -82,7 +83,7 @@ sealed class DesktopPreferences
                 StartHidden = (bool?)x.Element("startHidden") ?? false,
                 PinMain = (bool?)x.Element("pinMain") ?? false,
                 PinQuick = (bool?)x.Element("pinQuick") ?? true,
-                CheckUpdates = (bool?)x.Element("checkUpdates") ?? false,
+                CheckUpdates = (bool?)x.Element("checkUpdates") ?? true,
                 LastCheck = (long?)x.Element("lastCheck") ?? 0,
                 Appearance = Chrome.ValidMode((string)x.Element("appearance")),
                 LauncherBounds = ReadBounds(x.Element("launcher"),dpi),
@@ -92,7 +93,8 @@ sealed class DesktopPreferences
                 Main = ReadBounds(x.Element("main"),dpi), Compact = ReadBounds(x.Element("compact"),dpi)
             };
         }
-        catch (Exception) { return new DesktopPreferences(); }
+        // An unreadable preferences file may contain an opt-out. Avoid contacting GitHub in that case.
+        catch (Exception) { return new DesktopPreferences { CheckUpdates=false }; }
     }
 
     public bool Save(string file)
